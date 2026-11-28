@@ -14,167 +14,147 @@
  "hava": {
   "İstanbul": {
    "durum": "Kapalı",
-   "max": 15.9,
-   "min": 11.0,
-   "yagis": 3
+   "max": 16.8,
+   "min": 12.0,
+   "yagis": 0
   },
   "Ankara": {
    "durum": "Kapalı",
-   "max": 9.2,
-   "min": -1.6,
+   "max": 10.2,
+   "min": 1.5,
    "yagis": 0
   },
   "İzmir": {
    "durum": "Kapalı",
-   "max": 17.5,
-   "min": 6.0,
+   "max": 18.3,
+   "min": 8.4,
    "yagis": 0
   },
   "Bursa": {
    "durum": "Kapalı",
-   "max": 15.3,
-   "min": 1.5,
-   "yagis": 3
+   "max": 15.0,
+   "min": 7.8,
+   "yagis": 0
   },
   "Antalya": {
    "durum": "Kapalı",
-   "max": 20.6,
-   "min": 9.6,
+   "max": 19.7,
+   "min": 10.4,
    "yagis": 0
   },
   "Gaziantep": {
    "durum": "Kapalı",
-   "max": 13.4,
-   "min": 3.9,
-   "yagis": 0
+   "max": 13.8,
+   "min": 5.9,
+   "yagis": 3
   },
   "Mersin": {
    "durum": "Kapalı",
-   "max": 21.4,
-   "min": 10.5,
+   "max": 22.1,
+   "min": 12.4,
    "yagis": 0
   },
   "Adana": {
    "durum": "Kapalı",
-   "max": 19.4,
-   "min": 8.1,
+   "max": 20.7,
+   "min": 10.1,
    "yagis": 0
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-11-27",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-11-28",
   "maddeler": [
    {
-    "baslik": "–– Türkiye Cumhuriyeti, Pakistan İslam Cumhuriyeti ve Suudi Arabistan Krallığı Arasında Ortak Savunma İçin Mekke Anlaşmasının Onaylanması Hakkında Karar (Karar Sayısı: 12017)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-4.pdf"
+    "baslik": "7598 Türk Kızılay Kanunu",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-1.htm"
    },
    {
-    "baslik": "–– Türkiye Cumhuriyeti Hükümeti ve Palau Cumhuriyeti Hükümeti Arasında Hava Hizmetleri Anlaşmasının Onaylanması Hakkında Karar (Karar Sayısı: 12018)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-5.pdf"
+    "baslik": "–– Adana, Afyonkarahisar, Artvin, Bingöl, Denizli, Eskişehir, Hatay, İstanbul, Karaman, Mersin ve Sinop İllerinde Bulunan Bazı Alanların Orman Sınırları Dışına Çıkartılması Hakkında Karar (Karar Sayısı: 12056)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-2.pdf"
    },
    {
-    "baslik": "–– Türkiye Cumhuriyeti Hükümeti ile Cezayir Demokratik Halk Cumhuriyeti Hükümeti Arasında Sınıraşan Organize Suçlarla Mücadele Alanında İşbirliği Anlaşmasının Onaylanması Hakkında Karar (Karar Sayısı: 12019)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-6.pdf"
+    "baslik": "–– Sınır ve Koordinatları Gösterilen Alanın Bandırma Onyedi Eylül Üniversitesi Teknoloji Geliştirme Bölgesi Doğanpınar Ek Alanı Olarak Tespit Edilmesi Hakkında Karar (Karar Sayısı: 12057)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-3.pdf"
    },
    {
-    "baslik": "–– Türkiye Cumhuriyeti Hükümeti ile Mısır Arap Cumhuriyeti Hükümeti Arasında Bitki Karantinası Alanında Mutabakat Zaptı’nın Onaylanması Hakkında Karar (Karar Sayısı: 12020)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-7.pdf"
+    "baslik": "–– Sınır ve Koordinatları Gösterilen Alanın Bursa Teknik Üniversitesi Teknoloji Geliştirme Bölgesi Bursa INNOHUB Ek Alanı Olarak Tespit Edilmesi Hakkında Karar (Karar Sayısı: 12058)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-4.pdf"
    },
    {
-    "baslik": "–– Türkiye Cumhuriyeti Hükümeti ile Şili Cumhuriyeti Hükümeti Arasında Antarktika’da İşbirliği Hakkında Mutabakat Zaptının İlişik Notalarla Birlikte Onaylanması Hakkında Karar (Karar Sayısı: 12021)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-8.pdf"
+    "baslik": "–– 6802 Sayılı Gider Vergileri Kanununun 34 üncü Maddesinin Beşinci Fıkrasında Belirtilen Vergi Oranının Yeniden Belirlenmesi Hakkındaki 30/4/2026 Tarihli ve 11263 Sayılı Cumhurbaşkanı Kararının Eki Kararda Değişiklik Yapılması Hakkında Karar (Karar Sayısı: 12059)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-5.pdf"
    },
    {
-    "baslik": "–– Türkiye Cumhuriyeti Hükümeti ile Bangladeş Halk Cumhuriyeti Hükümeti Arasında Kültürel Varlıkların Korunması Alanında İşbirliğine İlişkin Mutabakat Zaptının Onaylanması Hakkında Karar (Karar Sayısı: 12022)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-9.pdf"
+    "baslik": "–– 400 kV (Gölbaşı-Sincan Brş.N.)-(Bağlum-Sincan Brş.N.) Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12060)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-6.pdf"
    },
    {
-    "baslik": "–– Türkiye Cumhuriyeti Hükümeti ile Gambiya Cumhuriyeti Hükümeti Arasında Enerji Alanında Mutabakat Zaptının Onaylanması Hakkında Karar (Karar Sayısı: 12023)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-10.pdf"
+    "baslik": "–– 154 kV Kilis-Elbeyli Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12061)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-7.pdf"
    },
    {
-    "baslik": "–– Türkiye Cumhuriyeti Milli Eğitim Bakanlığı ile Alman Kalkınma Bankası (KfW) Arasındaki Temiz Enerji ve Enerji Verimliliği Önlemleri Projesi Hakkında 19/3/2018 Tarihli Finansman Anlaşmasına Dair İlişik Ek Finansman Anlaşması ile 19/3/2018 Tarihli Finansman Anlaşması Hakkında Ayrı Anlaşmaya Dair Ekli Tadilat Mektubunun 23/12/2025 ve 21/7/2026 Tarihli İlişik Mektuplarla Birlikte Onaylanması Hakkında Karar (Karar Sayısı: 12024)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-11.pdf"
+    "baslik": "–– 154 kV (Beylikköprü-DDY Beylikköprü) Brş.N. Gürsöğüt HES Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12062)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-8.pdf"
    },
    {
-    "baslik": "–– AB-Türkiye Gümrük İşbirliği Komitesinin Avrupa Birliğinin Yetkilendirilmiş Yükümlü Statüsü Programı ile Türkiye Cumhuriyetinin Yetkilendirilmiş Yükümlü Statüsü Programının Karşılıklı Tanınmasına İlişkin Ekli 16 Temmuz 2026 Tarihli ve 1/2026 Sayılı Kararının Onaylanması Hakkında Karar (Karar Sayısı: 12025)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-12.pdf"
+    "baslik": "–– 154 kV (Pınarhisar-Traçim) Brş.N.-Pagder Aslan OSB Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12063)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-9.pdf"
    },
    {
-    "baslik": "–– Türkiye Cumhuriyeti Hükümeti ile Karadağ Hükümeti Arasında Karşılıklı Vize Muafiyeti Anlaşması Hükümlerinin Karadağ’ın Umuma Mahsus Pasaport Hamili Vatandaşları Bakımından Uygulanmasının Durdurulması Hakkında Karar (Karar Sayısı: 12026)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-13.pdf"
+    "baslik": "–– 154 kV (Çifteler TM-Kırka TM) Brş.N.-Adatoprakpınar DGES TM Girdi-Çıktı Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12064)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-10.pdf"
    },
    {
-    "baslik": "–– Kaynak Kullanımını Destekleme Fonu Kesintisi Hakkındaki Ekli Kararın Yürürlüğe Konulması Hakkında Karar (Karar Sayısı: 12027)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-14.pdf"
+    "baslik": "–– 154 kV Yeni Mağazacılık Afyon GES (Piribeyli GES) TM-Yunak TM Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12065)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-11.pdf"
    },
    {
-    "baslik": "–– 6183 Sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 51 inci Maddesinin Birinci Fıkrasında Yer Alan Gecikme Zammı Oranının, Her Ay İçin Ayrı Ayrı Uygulanmak Üzere %3,2 Olarak Belirlenmesi Hakkında Karar (Karar Sayısı: 12028)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-15.pdf"
+    "baslik": "–– 154 kV Demirli RES TM-(Kızılırmak TM-Kırşehir 2 TM) Girdi-Çıktı (A) Enerji İletim Hattı ve 154 kV Demirli RES TM-(Kızılırmak TM-Kırşehir 2 TM) Girdi-Çıktı (B) Enerji İletim Hattı Projeleri Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12066)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-12.pdf"
    },
    {
-    "baslik": "–– Elazığ İli, Karakocan İlçesi, Kızılca Mahallesi Sınırları İçerisinde Tesis Edilecek Olan Enerji Nakil Hattının Yapımı Amacıyla Ekli (I) Sayılı Liste ve Haritada Kamulaştırma Bilgisi ve Güzergâhı Belirtilen Taşınmazın, Ekli (II) Sayılı Liste ile Haritalarda Kamulaştırma Bilgileri ve Güzergâhları Gösterilen Enerji Nakil Hatlarının Yapımı Amacıyla Söz Konusu Güzergâhlara İsabet Eden Taşınmazlarda Elektrik Dağıtım Tesis Yerlerinin Mülkiyet Şeklinde, Hat Emniyet Sahalarının İse İrtifak Hakkı Kurulmak Suretiyle, Türkiye Elektrik Dağıtım Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12029)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-16.pdf"
+    "baslik": "–– 154 kV Parmakören Müstakil DGES TM-Gediz TM Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12067)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-13.pdf"
    },
    {
-    "baslik": "–– Bağlantı Anlaşması Uyarınca Tesis Edilecek 154 kV Saves Depolamalı Diyarbakır GES TM-Çınar TM Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12030)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-17.pdf"
+    "baslik": "–– Kamulaştırma Bilgileri Yer Alan Taşınmazın, İzmir İli, Ödemiş İlçesi, Suçıktı Mahallesinde Meydana Gelen Afet Nedeniyle Hak Sahibi Olan Afetzedelerin Barınma İhtiyacının Karşılanması Amacıyla Afet ve Acil Durum Yönetimi Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12068)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-14.pdf"
    },
    {
-    "baslik": "–– Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğüne Ait 400/154 kV Elbistan-A GIS Yenileme (Farklı Sahada) Transformatör Merkezi Sahası Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12031)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-18.pdf"
+    "baslik": "–– CNG İstasyon Yeri Yapımı Amacıyla Rize İlinde Bulunan Taşınmazın Enerji Piyasası Düzenleme Kurumu Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12069)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-15.pdf"
    },
    {
-    "baslik": "–– Özelleştirme İdaresi Başkanlığı ile İlgili Kararlar (Karar Sayısı: 12032, 12033, 12034, 12035, 12036, 12037, 12038, 12039, 12040)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-19.pdf"
+    "baslik": "–– Özelleştirme İdaresi Başkanlığı ile İlgili Kararlar (Karar Sayısı: 12070, 12071, 12072, 12073, 12074)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-16.pdf"
    },
    {
-    "baslik": "–– Hâkimler ve Savcılar Kurulu Genel Kurulunca Yargıtay Üyeliklerine Seçilenler Hakkında Karar (No: 1543)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-1.pdf"
+    "baslik": "–– Bazı Kamu Kurum ve Kuruluşlarına Ait Dolu ve Boş Kadrolarda Değişiklik Yapılması Hakkında Karar (Karar: 2026/413)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-17.pdf"
    },
    {
-    "baslik": "–– Cumhurbaşkanlığı Tarafından Yapılan Atamalar Hakkında Kararlar (Karar: 2026/400, 401, 402, 403, 404, 405, 406, 407, 408)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-20.pdf"
+    "baslik": "–– Bazı Kamu İktisadi Teşebbüslerine Ait Kadro ve Pozisyonların İptali ve İhdası Hakkında Karar (Karar: 2026/414)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-18.pdf"
    },
    {
-    "baslik": "–– Bina Yangın Yönetmeliği (Karar Sayısı: 12041)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-21.pdf"
+    "baslik": "–– Fintlix Elektronik Para ve Ödeme Hizmetleri A.Ş.’nin Faaliyet İzninin İptal Edilmesine İlişkin Karar",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-19.pdf"
    },
    {
-    "baslik": "–– Korunan Alanların Tespit, Tescil ve Onayına İlişkin Usul ve Esaslara Dair Yönetmelikte Değişiklik Yapılması Hakkında Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-2.htm"
+    "baslik": "–– Enerji Piyasası Düzenleme Kurulunun 26/11/2026 Tarihli ve 15074 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-20.pdf"
    },
    {
-    "baslik": "–– Güvence Hesabı Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-3.htm"
+    "baslik": "–– Enerji Piyasası Düzenleme Kurulunun 26/11/2026 Tarihli ve 15075 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-21.pdf"
    },
    {
-    "baslik": "–– Tahsilat Genel Tebliği (Seri:C Sıra No:10)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-22.htm"
-   },
-   {
-    "baslik": "–– Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2026/111, K: 2026/104 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-23.pdf"
-   },
-   {
-    "baslik": "–– Anayasa Mahkemesinin 4/6/2026 Tarihli ve E: 2026/126, K: 2026/124 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-24.pdf"
-   },
-   {
-    "baslik": "–– Anayasa Mahkemesinin 4/6/2026 Tarihli ve E: 2025/237, K: 2026/130 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-25.pdf"
-   },
-   {
-    "baslik": "–– Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2025/112, K: 2026/193 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-26.pdf"
-   },
-   {
-    "baslik": "–– Anayasa Mahkemesinin 2/4/2026 Tarihli ve 2020/34811 Başvuru Numaralı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-27.pdf"
+    "baslik": "–– Yargıtay 9. Hukuk Dairesine Ait Kararlar",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-22.pdf"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128.pdf"
  },
- "guncelleme": "2026-11-27T17:19+03:00",
+ "guncelleme": "2026-11-28T16:59+03:00",
  "hatalar": {}
 }
