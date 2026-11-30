@@ -1,76 +1,124 @@
 {
  "kurlar": {
-  "tarih": "27.11.2026",
-  "bulten": "2026/224",
+  "tarih": "30.11.2026",
+  "bulten": "2026/225",
   "USD": {
-   "efektif_alis": 50.5689,
-   "efektif_satis": 50.7716
+   "efektif_alis": 50.684,
+   "efektif_satis": 50.8871
   },
   "EUR": {
-   "efektif_alis": 55.467,
-   "efektif_satis": 55.6892
+   "efektif_alis": 55.2959,
+   "efektif_satis": 55.5174
   }
  },
  "hava": {
   "İstanbul": {
    "durum": "Hafif yağmur",
-   "max": 13.2,
-   "min": 8.4,
-   "yagis": 70
+   "max": 7.7,
+   "min": 5.8,
+   "yagis": 85
   },
   "Ankara": {
    "durum": "Kapalı",
-   "max": 12.6,
-   "min": 2.7,
+   "max": 7.1,
+   "min": 2.5,
    "yagis": 0
   },
   "İzmir": {
    "durum": "Kapalı",
-   "max": 18.3,
-   "min": 8.5,
+   "max": 14.1,
+   "min": 9.0,
    "yagis": 0
   },
   "Bursa": {
    "durum": "Hafif yağmur",
-   "max": 12.7,
-   "min": 6.3,
-   "yagis": 90
+   "max": 8.0,
+   "min": 5.3,
+   "yagis": 85
   },
   "Antalya": {
-   "durum": "Kapalı",
-   "max": 22.2,
-   "min": 12.4,
-   "yagis": 3
+   "durum": "Sağanak",
+   "max": 18.9,
+   "min": 12.7,
+   "yagis": 10
   },
   "Gaziantep": {
-   "durum": "Sağanak",
-   "max": 9.7,
-   "min": 8.2,
-   "yagis": 100
+   "durum": "Çisenti",
+   "max": 10.1,
+   "min": 8.1,
+   "yagis": 38
   },
   "Mersin": {
    "durum": "Kapalı",
-   "max": 20.0,
-   "min": 12.7,
+   "max": 21.4,
+   "min": 10.9,
    "yagis": 8
   },
   "Adana": {
    "durum": "Kapalı",
-   "max": 17.7,
-   "min": 12.2,
-   "yagis": 38
+   "max": 21.0,
+   "min": 8.4,
+   "yagis": 0
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-11-29",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-11-30",
   "maddeler": [
    {
-    "baslik": "–– Mersin Büyükşehir Belediyesi İmar Yönetmeliği",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261129-1.htm"
+    "baslik": "–– Dokuz Eylül Üniversitesi Yapay Zeka ve Veri Bilimi Uygulama ve Araştırma Merkezi Yönetmeliği",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-1.htm"
+   },
+   {
+    "baslik": "–– 2026 Yılı Ekim Ayına Ait Dahilde İşleme İzin Belgelerinin (D1) Listesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-2.pdf"
+   },
+   {
+    "baslik": "–– 2026 Yılı Ekim Ayına Ait Yurt İçi Satış ve Teslim Belgelerinin (D3) Listesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-3.pdf"
+   },
+   {
+    "baslik": "–– 2026 Yılı Ekim Ayına Ait Firma Talebine İstinaden İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-4.pdf"
+   },
+   {
+    "baslik": "–– 2026 Yılı Ekim Ayına Ait Resen İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-5.pdf"
+   },
+   {
+    "baslik": "–– Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/151, K: 2026/137 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-6.pdf"
+   },
+   {
+    "baslik": "–– Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/48, K: 2026/149 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-7.pdf"
+   },
+   {
+    "baslik": "–– Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2025/250, K: 2026/150 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-8.pdf"
+   },
+   {
+    "baslik": "–– Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/149, K: 2026/159 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-9.pdf"
+   },
+   {
+    "baslik": "–– Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/153, K: 2026/160 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-10.pdf"
+   },
+   {
+    "baslik": "–– Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/258, K: 2026/161 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-11.pdf"
+   },
+   {
+    "baslik": "–– Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2026/52, K: 2026/163 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-12.pdf"
+   },
+   {
+    "baslik": "–– Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2026/28, K: 2026/165 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-13.pdf"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261129.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130.pdf"
  },
- "guncelleme": "2026-11-29T17:01+03:00",
+ "guncelleme": "2026-11-30T17:28+03:00",
  "hatalar": {}
 }
