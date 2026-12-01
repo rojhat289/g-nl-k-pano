@@ -1,124 +1,112 @@
 {
  "kurlar": {
-  "tarih": "30.11.2026",
-  "bulten": "2026/225",
+  "tarih": "01.12.2026",
+  "bulten": "2026/226",
   "USD": {
-   "efektif_alis": 50.684,
-   "efektif_satis": 50.8871
+   "efektif_alis": 50.7111,
+   "efektif_satis": 50.9143
   },
   "EUR": {
-   "efektif_alis": 55.2959,
-   "efektif_satis": 55.5174
+   "efektif_alis": 55.3419,
+   "efektif_satis": 55.5636
   }
  },
  "hava": {
   "İstanbul": {
    "durum": "Hafif yağmur",
-   "max": 7.7,
-   "min": 5.8,
-   "yagis": 85
+   "max": 7.0,
+   "min": 5.3,
+   "yagis": 90
   },
   "Ankara": {
-   "durum": "Kapalı",
-   "max": 7.1,
-   "min": 2.5,
-   "yagis": 0
+   "durum": "Hafif kar",
+   "max": 3.2,
+   "min": 0.1,
+   "yagis": 55
   },
   "İzmir": {
    "durum": "Kapalı",
-   "max": 14.1,
-   "min": 9.0,
+   "max": 11.2,
+   "min": 7.2,
    "yagis": 0
   },
   "Bursa": {
    "durum": "Hafif yağmur",
-   "max": 8.0,
-   "min": 5.3,
-   "yagis": 85
+   "max": 7.0,
+   "min": 3.9,
+   "yagis": 80
   },
   "Antalya": {
-   "durum": "Sağanak",
-   "max": 18.9,
-   "min": 12.7,
-   "yagis": 10
+   "durum": "Yağmurlu",
+   "max": 17.2,
+   "min": 12.4,
+   "yagis": 55
   },
   "Gaziantep": {
-   "durum": "Çisenti",
-   "max": 10.1,
-   "min": 8.1,
-   "yagis": 38
+   "durum": "Sağanak",
+   "max": 10.8,
+   "min": 8.0,
+   "yagis": 40
   },
   "Mersin": {
-   "durum": "Kapalı",
-   "max": 21.4,
-   "min": 10.9,
-   "yagis": 8
+   "durum": "Hafif yağmur",
+   "max": 19.0,
+   "min": 13.7,
+   "yagis": 78
   },
   "Adana": {
-   "durum": "Kapalı",
-   "max": 21.0,
-   "min": 8.4,
-   "yagis": 0
+   "durum": "Sağanak",
+   "max": 18.4,
+   "min": 12.7,
+   "yagis": 58
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-11-30",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-01",
   "maddeler": [
    {
-    "baslik": "–– Dokuz Eylül Üniversitesi Yapay Zeka ve Veri Bilimi Uygulama ve Araştırma Merkezi Yönetmeliği",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-1.htm"
+    "baslik": "–– Düzce Üniversitesi Süs ve Tıbbi Bitkiler Üretim Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-1.htm"
    },
    {
-    "baslik": "–– 2026 Yılı Ekim Ayına Ait Dahilde İşleme İzin Belgelerinin (D1) Listesi",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-2.pdf"
+    "baslik": "–– Kamu Kurum ve Kuruluşları Tarafından Yapılan Genel Amaçlı Malî Raporlamanın Kavramsal Çerçevesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-2.pdf"
    },
    {
-    "baslik": "–– 2026 Yılı Ekim Ayına Ait Yurt İçi Satış ve Teslim Belgelerinin (D3) Listesi",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-3.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2025/254, K: 2026/178 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-3.pdf"
    },
    {
-    "baslik": "–– 2026 Yılı Ekim Ayına Ait Firma Talebine İstinaden İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-4.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/29, K: 2026/194 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-4.pdf"
    },
    {
-    "baslik": "–– 2026 Yılı Ekim Ayına Ait Resen İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-5.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/47, K: 2026/195 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-5.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/151, K: 2026/137 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-6.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/9, K: 2026/197 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-6.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/48, K: 2026/149 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-7.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/80, K: 2026/202 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-7.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2025/250, K: 2026/150 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-8.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 29/9/2026 Tarihli ve E: 2026/62, K: 2026/211 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-8.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/149, K: 2026/159 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-9.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 21/10/2026 Tarihli ve E: 2026/163, K: 2026/234 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-9.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/153, K: 2026/160 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-10.pdf"
-   },
-   {
-    "baslik": "–– Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/258, K: 2026/161 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-11.pdf"
-   },
-   {
-    "baslik": "–– Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2026/52, K: 2026/163 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-12.pdf"
-   },
-   {
-    "baslik": "–– Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2026/28, K: 2026/165 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-13.pdf"
+    "baslik": "–– Yargıtay 9. Hukuk Dairesine Ait Kararlar",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-10.pdf"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201.pdf"
  },
- "guncelleme": "2026-11-30T17:28+03:00",
+ "guncelleme": "2026-12-01T18:05+03:00",
  "hatalar": {}
 }
