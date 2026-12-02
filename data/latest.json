@@ -1,14 +1,14 @@
 {
  "kurlar": {
-  "tarih": "01.12.2026",
-  "bulten": "2026/226",
+  "tarih": "02.12.2026",
+  "bulten": "2026/227",
   "USD": {
-   "efektif_alis": 50.7111,
-   "efektif_satis": 50.9143
+   "efektif_alis": 50.7322,
+   "efektif_satis": 50.9355
   },
   "EUR": {
-   "efektif_alis": 55.3419,
-   "efektif_satis": 55.5636
+   "efektif_alis": 55.1053,
+   "efektif_satis": 55.3261
   }
  },
  "hava": {
@@ -62,51 +62,45 @@
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-01",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-02",
   "maddeler": [
    {
-    "baslik": "–– Düzce Üniversitesi Süs ve Tıbbi Bitkiler Üretim Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-1.htm"
+    "baslik": "–– Kastamonu Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezi Yönetmeliği",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-1.htm"
    },
    {
-    "baslik": "–– Kamu Kurum ve Kuruluşları Tarafından Yapılan Genel Amaçlı Malî Raporlamanın Kavramsal Çerçevesi",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-2.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2025/164, K: 2026/105 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-2.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2025/254, K: 2026/178 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-3.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/15, K: 2026/144 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-3.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/29, K: 2026/194 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-4.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2026/64, K: 2026/180 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/47, K: 2026/195 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-5.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2025/7, K: 2026/196 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-5.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/9, K: 2026/197 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-6.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 21/10/2026 Tarihli ve E: 2026/157, K: 2026/230 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-6.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/80, K: 2026/202 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-7.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 21/10/2026 Tarihli ve E: 2026/119, K: 2026/233 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-7.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 29/9/2026 Tarihli ve E: 2026/62, K: 2026/211 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-8.pdf"
-   },
-   {
-    "baslik": "–– Anayasa Mahkemesinin 21/10/2026 Tarihli ve E: 2026/163, K: 2026/234 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-9.pdf"
-   },
-   {
-    "baslik": "–– Yargıtay 9. Hukuk Dairesine Ait Kararlar",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-10.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 12/5/2026 Tarihli ve 2021/55302 Başvuru Numaralı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-8.pdf"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202.pdf"
  },
- "guncelleme": "2026-12-01T18:05+03:00",
- "hatalar": {}
+ "guncelleme": "2026-12-02T18:15+03:00",
+ "hatalar": {
+  "hava": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+ }
 }
