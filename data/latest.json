@@ -1,200 +1,208 @@
 {
  "kurlar": {
-  "tarih": "03.12.2026",
-  "bulten": "2026/228",
+  "tarih": "04.12.2026",
+  "bulten": "2026/229",
   "USD": {
-   "efektif_alis": 50.758,
-   "efektif_satis": 50.9614
+   "efektif_alis": 50.7728,
+   "efektif_satis": 50.9763
   },
   "EUR": {
-   "efektif_alis": 54.954,
-   "efektif_satis": 55.1742
+   "efektif_alis": 54.8465,
+   "efektif_satis": 55.0663
   }
  },
  "hava": {
   "İstanbul": {
    "durum": "Hafif yağmur",
-   "max": 7.8,
-   "min": 6.6,
-   "yagis": 95
+   "max": 7.1,
+   "min": 4.8,
+   "yagis": 68
   },
   "Ankara": {
    "durum": "Hafif yağmur",
-   "max": 5.8,
-   "min": 1.8,
-   "yagis": 100
+   "max": 7.1,
+   "min": 1.2,
+   "yagis": 60
   },
   "İzmir": {
    "durum": "Kapalı",
-   "max": 11.9,
-   "min": 7.2,
-   "yagis": 10
+   "max": 13.0,
+   "min": 6.4,
+   "yagis": 0
   },
   "Bursa": {
-   "durum": "Hafif yağmur",
-   "max": 7.6,
-   "min": 4.8,
-   "yagis": 100
+   "durum": "Kapalı",
+   "max": 7.9,
+   "min": 3.4,
+   "yagis": 10
   },
   "Antalya": {
-   "durum": "Kapalı",
-   "max": 16.3,
-   "min": 9.5,
-   "yagis": 15
+   "durum": "Hafif yağmur",
+   "max": 17.9,
+   "min": 10.6,
+   "yagis": 20
   },
   "Gaziantep": {
-   "durum": "Gök gürültülü",
-   "max": 11.8,
-   "min": 7.5,
-   "yagis": 93
+   "durum": "Parçalı bulutlu",
+   "max": 11.4,
+   "min": 5.5,
+   "yagis": 8
   },
   "Mersin": {
-   "durum": "Gök gürültülü",
-   "max": 17.0,
-   "min": 11.5,
-   "yagis": 98
+   "durum": "Kapalı",
+   "max": 16.8,
+   "min": 9.8,
+   "yagis": 10
   },
   "Adana": {
-   "durum": "Gök gürültülü",
-   "max": 16.9,
-   "min": 12.0,
-   "yagis": 100
+   "durum": "Parçalı bulutlu",
+   "max": 17.4,
+   "min": 8.1,
+   "yagis": 0
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-03",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-04",
   "maddeler": [
    {
-    "baslik": "–– Demiroğlu Bilim Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-1.htm"
+    "baslik": "–– Hâkimler ve Savcılar Kuruluna Ait Atama Kararları",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-1.pdf"
    },
    {
-    "baslik": "–– II. Engelli Hakları Ulusal Eylem Planı (2026-2030) ile İlgili 2026/14 Sayılı Cumhurbaşkanlığı Genelgesi",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-2.pdf"
+    "baslik": "–– Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1715 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-2.pdf"
    },
    {
-    "baslik": "–– Atıkların Karayolunda Taşınmasına İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-3.htm"
+    "baslik": "–– Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1716 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-3.pdf"
    },
    {
-    "baslik": "–– Tahsilat Genel Tebliği (Seri:B Sıra No:21)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-4.htm"
+    "baslik": "–– Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-4.htm"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2025/23 (Siyasi Parti Mali Denetimi), K: 2026/64 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-5.pdf"
+    "baslik": "–– Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-5.htm"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2025/99 (Siyasi Parti Mali Denetimi), K: 2026/65 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-6.pdf"
+    "baslik": "–– Toplu Konut İdaresi Başkanlığı Sosyal Konutların Süreli Tahsisi ve Yönetimi Hakkında Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-6.htm"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/48 (Siyasi Parti Mali Denetimi), K: 2026/66 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-7.pdf"
+    "baslik": "–– Orman Kanununun 18 inci Maddesinin Uygulanması Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-7.htm"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/59 (Siyasi Parti Mali Denetimi), K: 2026/67 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-8.pdf"
+    "baslik": "–– Enerji Piyasası Düzenleme Kurulunun 03/12/2026 Tarihli ve 15089, 15090, 15091, 15092 ve 15093 Sayılı Kararları",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-8.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/64 (Siyasi Parti Mali Denetimi), K: 2026/68 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-9.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/42 (Siyasi Parti Mali Denetimi), K: 2026/84 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-9.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/71 (Siyasi Parti Mali Denetimi), K: 2026/69 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-10.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/55 (Siyasi Parti Mali Denetimi), K: 2026/85 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-10.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/74 (Siyasi Parti Mali Denetimi), K: 2026/70 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-11.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/51 (Siyasi Parti Mali Denetimi), K: 2026/86 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-11.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/89 (Siyasi Parti Mali Denetimi), K: 2026/71 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-12.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/67 (Siyasi Parti Mali Denetimi), K: 2026/87 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-12.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/91 (Siyasi Parti Mali Denetimi), K: 2026/72 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-13.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/6 (Siyasi Parti Mali Denetimi), K: 2026/88 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-13.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2024/68 (Siyasi Parti Mali Denetimi), K: 2026/73 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-14.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/8 (Siyasi Parti Mali Denetimi), K: 2026/89 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-14.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2021/19 (Siyasi Parti Mali Denetimi), K: 2026/74 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-15.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/13 (Siyasi Parti Mali Denetimi), K: 2026/90 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-15.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/35 (Siyasi Parti Mali Denetimi), K: 2026/75 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-16.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/15 (Siyasi Parti Mali Denetimi), K: 2026/91 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-16.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2022/3 (Siyasi Parti Mali Denetimi), K: 2026/76 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-17.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/18 (Siyasi Parti Mali Denetimi), K: 2026/92 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-17.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2022/14 (Siyasi Parti Mali Denetimi), K: 2026/77 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-18.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/36 (Siyasi Parti Mali Denetimi), K: 2026/93 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-18.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2022/15 (Siyasi Parti Mali Denetimi), K: 2026/78 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-19.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/40 (Siyasi Parti Mali Denetimi), K: 2026/94 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-19.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2022/53 (Siyasi Parti Mali Denetimi), K: 2026/79 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-20.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/48 (Siyasi Parti Mali Denetimi), K: 2026/95 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-20.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2022/102 (Siyasi Parti Mali Denetimi), K: 2026/80 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-21.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/53 (Siyasi Parti Mali Denetimi), K: 2026/96 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-21.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/18 (Siyasi Parti Mali Denetimi), K: 2026/81 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-22.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/56 (Siyasi Parti Mali Denetimi), K: 2026/97 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-22.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/23 (Siyasi Parti Mali Denetimi), K: 2026/82 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-23.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/57 (Siyasi Parti Mali Denetimi), K: 2026/98 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-23.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/61 (Siyasi Parti Mali Denetimi), K: 2026/83 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-24.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/60 (Siyasi Parti Mali Denetimi), K: 2026/99 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-24.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 23/7/2026 Tarihli ve 2025/36576 Başvuru Numaralı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-25.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/62 (Siyasi Parti Mali Denetimi), K: 2026/100 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-25.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 23/7/2026 Tarihli ve 2026/15792 Başvuru Numaralı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-26.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/63 (Siyasi Parti Mali Denetimi), K: 2026/101 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-26.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 6/5/2026 Tarihli ve 2021/56404 Başvuru Numaralı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-27.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/66 (Siyasi Parti Mali Denetimi), K: 2026/102 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-27.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 30/6/2026 Tarihli ve 2021/61184 Başvuru Numaralı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-28.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/82 (Siyasi Parti Mali Denetimi), K: 2026/103 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-28.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 1/7/2026 Tarihli ve 2022/50277 Başvuru Numaralı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-29.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/90 (Siyasi Parti Mali Denetimi), K: 2026/104 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-29.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 21/7/2026 Tarihli ve 2022/72639 Başvuru Numaralı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-30.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/103 (Siyasi Parti Mali Denetimi), K: 2026/105 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-30.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 22/7/2026 Tarihli ve 2023/28304 Başvuru Numaralı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-31.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/82 (Siyasi Parti Mali Denetimi), K: 2026/106 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-31.pdf"
    },
    {
-    "baslik": "–– Yargıtay 9. Hukuk Dairesine Ait Karar",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-32.pdf"
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/102 (Siyasi Parti Mali Denetimi), K: 2026/107 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-32.pdf"
+   },
+   {
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/35 (Siyasi Parti Mali Denetimi), K: 2026/108 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-33.pdf"
+   },
+   {
+    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/38 (Siyasi Parti Mali Denetimi), K: 2026/109 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-34.pdf"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf"
  },
- "guncelleme": "2026-12-03T18:23+03:00",
+ "guncelleme": "2026-12-04T17:16+03:00",
  "hatalar": {}
 }
