@@ -13,112 +13,68 @@
  },
  "hava": {
   "İstanbul": {
-   "durum": "Hafif yağmur",
-   "max": 6.5,
-   "min": 4.6,
-   "yagis": 80
+   "durum": "Sağanak",
+   "max": 5.6,
+   "min": 3.1,
+   "yagis": 90
   },
   "Ankara": {
-   "durum": "Kapalı",
-   "max": 5.0,
-   "min": 0.5,
-   "yagis": 28
+   "durum": "Hafif kar",
+   "max": 2.2,
+   "min": -0.1,
+   "yagis": 13
   },
   "İzmir": {
-   "durum": "Kapalı",
-   "max": 12.5,
-   "min": 6.0,
-   "yagis": 0
+   "durum": "Hafif yağmur",
+   "max": 8.9,
+   "min": 4.3,
+   "yagis": 63
   },
   "Bursa": {
-   "durum": "Hafif yağmur",
-   "max": 6.9,
-   "min": 3.4,
-   "yagis": 68
+   "durum": "Sağanak",
+   "max": 5.5,
+   "min": 0.9,
+   "yagis": 100
   },
   "Antalya": {
-   "durum": "Kapalı",
-   "max": 16.6,
-   "min": 8.9,
-   "yagis": 0
+   "durum": "Hafif yağmur",
+   "max": 13.0,
+   "min": 8.4,
+   "yagis": 5
   },
   "Gaziantep": {
-   "durum": "Kapalı",
-   "max": 9.6,
-   "min": 4.0,
-   "yagis": 15
+   "durum": "Sağanak",
+   "max": 5.8,
+   "min": 3.9,
+   "yagis": 100
   },
   "Mersin": {
-   "durum": "Kapalı",
-   "max": 16.7,
-   "min": 7.3,
-   "yagis": 15
+   "durum": "Hafif yağmur",
+   "max": 14.2,
+   "min": 9.0,
+   "yagis": 90
   },
   "Adana": {
-   "durum": "Parçalı bulutlu",
-   "max": 17.4,
-   "min": 7.3,
-   "yagis": 5
+   "durum": "Sağanak",
+   "max": 13.2,
+   "min": 8.8,
+   "yagis": 98
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-05",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-06",
   "maddeler": [
    {
-    "baslik": "–– İçişleri Bakanlığı (Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı) Tarafından, 30/5/1985 Tarihli ve 3212 Sayılı Kanun Kapsamında 2027 Yılında Anlaşma Akdedilmeksizin Verilebilecek Mal veya Hizmetlerin Parasal Limiti ile Cinsinin Belirlenmesine İlişkin Karar (Karar Sayısı: 12087)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-1.pdf"
+    "baslik": "–– Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığı Çalışma Usul ve Esasları Hakkında Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206-1.htm"
    },
    {
-    "baslik": "–– Çukurova Teknoloji Geliştirme Bölgesinin Sınır ve Koordinatlarının Değiştirilmesi Hakkında Karar (Karar Sayısı: 12088)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-2.pdf"
-   },
-   {
-    "baslik": "–– Halkalı-Ispartakule-Çerkezköy Yüksek Standartlı Demiryolu Projesinin Km:41+120-60+435 Arasındaki Kesiminde Gerçekleştirilen Güzergâh Revizyonu Nedeniyle Bazı Taşınmazların Ulaştırma ve Altyapı Bakanlığı (Altyapı Yatırımları Genel Müdürlüğü) Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12089)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-3.pdf"
-   },
-   {
-    "baslik": "–– Aksaray-Ulukışla-Yenice Kesimi 2. Kısım (Km: 20+400.00-55+001.00) Yüksek Standartlı Demiryolu Hattı Projesinin Belirlenen İş Programına ve Taahhüt Edilen Sürelere Uygun Şekilde Tamamlanması Amacıyla Bazı Taşınmazların Ulaştırma ve Altyapı Bakanlığı (Altyapı Yatırımları Genel Müdürlüğü) Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12090)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-4.pdf"
-   },
-   {
-    "baslik": "–– Bayburt-Gümüşhane Havalimanı Üstyapı Tesisleri ve Müteferrik İşler İnşaatı İşi Kapsamında, Havalimanı girişinin D052 Bayburt-Erzincan Devlet Yolu Üzerinden Sağlanabilmesi İçin Devlet Yolu ile Havalimanı Yerleşkesi Arasında Bağlantı Yolu Yapılması Amacıyla Bazı Taşınmazların Ulaştırma ve Altyapı Bakanlığı (Altyapı Yatırımları Genel Müdürlüğü) Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12091)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-5.pdf"
-   },
-   {
-    "baslik": "–– Türkiye Bilimler Akademisi Tarafından Tertiplenecek Uluslararası Organizasyonlar ve Toplantılardan Cumhurbaşkanı Tarafından Belirlenenlerin Yürütülmesine Yönelik 4734 Sayılı Kamu İhale Kanununun 3 üncü Maddesinin (z) Bendi Kapsamında Yapılacak Alımlara İlişkin Usul ve Esaslar (Karar Sayısı: 12092)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-6.pdf"
-   },
-   {
-    "baslik": "–– Cumhurbaşkanlığı Raportörlüğü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-7.pdf"
-   },
-   {
-    "baslik": "–– Tek Kullanımlık Plastiklere İlişkin Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-8.htm"
-   },
-   {
-    "baslik": "–– Emniyet Hizmetleri Sınıfı Mensupları Kıyafet Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-9.htm"
-   },
-   {
-    "baslik": "–– Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-10.htm"
-   },
-   {
-    "baslik": "–– İşkolu Tespit Kararları (No: 2026/70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-11.pdf"
-   },
-   {
-    "baslik": "–– Enerji Piyasası Düzenleme Kurulunun 19/11/2026 Tarihli ve 15046, 15048-1 ve 15048-2 Sayılı Kararları",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-12.pdf"
-   },
-   {
-    "baslik": "–– Yargıtay 9. Hukuk Dairesine Ait Karar",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-13.pdf"
+    "baslik": "–– Osmaniye Korkut Ata Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206-2.htm"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206.pdf"
  },
- "guncelleme": "2026-12-05T17:04+03:00",
+ "guncelleme": "2026-12-06T16:58+03:00",
  "hatalar": {}
 }
