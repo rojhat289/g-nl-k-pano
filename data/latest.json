@@ -1,80 +1,80 @@
 {
  "kurlar": {
-  "tarih": "04.12.2026",
-  "bulten": "2026/229",
+  "tarih": "07.12.2026",
+  "bulten": "2026/230",
   "USD": {
-   "efektif_alis": 50.7728,
-   "efektif_satis": 50.9763
+   "efektif_alis": 50.8931,
+   "efektif_satis": 51.097
   },
   "EUR": {
-   "efektif_alis": 54.8465,
-   "efektif_satis": 55.0663
+   "efektif_alis": 55.213,
+   "efektif_satis": 55.4343
   }
  },
  "hava": {
   "İstanbul": {
-   "durum": "Sağanak",
-   "max": 5.6,
-   "min": 3.1,
-   "yagis": 90
+   "durum": "Hava kodu 85",
+   "max": 3.0,
+   "min": 1.0,
+   "yagis": 95
   },
   "Ankara": {
-   "durum": "Hafif kar",
-   "max": 2.2,
-   "min": -0.1,
-   "yagis": 13
+   "durum": "Kapalı",
+   "max": 0.1,
+   "min": -4.2,
+   "yagis": 8
   },
   "İzmir": {
-   "durum": "Hafif yağmur",
-   "max": 8.9,
-   "min": 4.3,
-   "yagis": 63
+   "durum": "Parçalı bulutlu",
+   "max": 7.1,
+   "min": 1.9,
+   "yagis": 0
   },
   "Bursa": {
-   "durum": "Sağanak",
-   "max": 5.5,
-   "min": 0.9,
-   "yagis": 100
+   "durum": "Hava kodu 85",
+   "max": 3.1,
+   "min": 0.2,
+   "yagis": 93
   },
   "Antalya": {
-   "durum": "Hafif yağmur",
-   "max": 13.0,
-   "min": 8.4,
-   "yagis": 5
+   "durum": "Az bulutlu",
+   "max": 11.0,
+   "min": 5.4,
+   "yagis": 0
   },
   "Gaziantep": {
-   "durum": "Sağanak",
-   "max": 5.8,
-   "min": 3.9,
-   "yagis": 100
+   "durum": "Hava kodu 85",
+   "max": 6.6,
+   "min": -0.9,
+   "yagis": 95
   },
   "Mersin": {
-   "durum": "Hafif yağmur",
-   "max": 14.2,
-   "min": 9.0,
-   "yagis": 90
+   "durum": "Sağanak",
+   "max": 12.2,
+   "min": 3.1,
+   "yagis": 83
   },
   "Adana": {
-   "durum": "Sağanak",
-   "max": 13.2,
-   "min": 8.8,
-   "yagis": 98
+   "durum": "Hafif yağmur",
+   "max": 11.6,
+   "min": 3.4,
+   "yagis": 100
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-06",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-07",
   "maddeler": [
    {
-    "baslik": "–– Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığı Çalışma Usul ve Esasları Hakkında Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206-1.htm"
+    "baslik": "–– Anadolu Üniversitesi Türk Dünyası Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261207-1.htm"
    },
    {
-    "baslik": "–– Osmaniye Korkut Ata Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206-2.htm"
+    "baslik": "–– Selçuk Üniversitesi Sürekli Eğitim Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261207-2.htm"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261207.pdf"
  },
- "guncelleme": "2026-12-06T16:58+03:00",
+ "guncelleme": "2026-12-07T17:27+03:00",
  "hatalar": {}
 }
