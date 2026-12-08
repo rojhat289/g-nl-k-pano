@@ -1,80 +1,80 @@
 {
  "kurlar": {
-  "tarih": "07.12.2026",
-  "bulten": "2026/230",
+  "tarih": "08.12.2026",
+  "bulten": "2026/231",
   "USD": {
-   "efektif_alis": 50.8931,
-   "efektif_satis": 51.097
+   "efektif_alis": 50.9193,
+   "efektif_satis": 51.1233
   },
   "EUR": {
-   "efektif_alis": 55.213,
-   "efektif_satis": 55.4343
+   "efektif_alis": 55.2763,
+   "efektif_satis": 55.4978
   }
  },
  "hava": {
   "İstanbul": {
-   "durum": "Hava kodu 85",
-   "max": 3.0,
-   "min": 1.0,
-   "yagis": 95
+   "durum": "Hafif kar",
+   "max": 4.7,
+   "min": 0.4,
+   "yagis": 43
   },
   "Ankara": {
    "durum": "Kapalı",
-   "max": 0.1,
-   "min": -4.2,
-   "yagis": 8
+   "max": -0.4,
+   "min": -4.0,
+   "yagis": 10
   },
   "İzmir": {
-   "durum": "Parçalı bulutlu",
-   "max": 7.1,
-   "min": 1.9,
+   "durum": "Açık",
+   "max": 8.3,
+   "min": -0.6,
    "yagis": 0
   },
   "Bursa": {
-   "durum": "Hava kodu 85",
-   "max": 3.1,
-   "min": 0.2,
-   "yagis": 93
+   "durum": "Hafif kar",
+   "max": 2.5,
+   "min": -0.8,
+   "yagis": 65
   },
   "Antalya": {
-   "durum": "Az bulutlu",
-   "max": 11.0,
-   "min": 5.4,
+   "durum": "Açık",
+   "max": 11.5,
+   "min": 4.8,
    "yagis": 0
   },
   "Gaziantep": {
-   "durum": "Hava kodu 85",
-   "max": 6.6,
-   "min": -0.9,
-   "yagis": 95
+   "durum": "Açık",
+   "max": 2.1,
+   "min": -2.4,
+   "yagis": 0
   },
   "Mersin": {
-   "durum": "Sağanak",
-   "max": 12.2,
-   "min": 3.1,
-   "yagis": 83
+   "durum": "Parçalı bulutlu",
+   "max": 10.2,
+   "min": 0.7,
+   "yagis": 65
   },
   "Adana": {
-   "durum": "Hafif yağmur",
-   "max": 11.6,
-   "min": 3.4,
-   "yagis": 100
+   "durum": "Parçalı bulutlu",
+   "max": 9.5,
+   "min": 0.6,
+   "yagis": 3
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-07",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-08",
   "maddeler": [
    {
-    "baslik": "–– Anadolu Üniversitesi Türk Dünyası Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261207-1.htm"
+    "baslik": "–– Eskişehir Osmangazi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-1.htm"
    },
    {
-    "baslik": "–– Selçuk Üniversitesi Sürekli Eğitim Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261207-2.htm"
+    "baslik": "–– İstanbul Beykent Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-2.htm"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261207.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208.pdf"
  },
- "guncelleme": "2026-12-07T17:27+03:00",
+ "guncelleme": "2026-12-08T17:18+03:00",
  "hatalar": {}
 }
