@@ -1,80 +1,84 @@
 {
  "kurlar": {
-  "tarih": "08.12.2026",
-  "bulten": "2026/231",
+  "tarih": "09.12.2026",
+  "bulten": "2026/232",
   "USD": {
-   "efektif_alis": 50.9193,
-   "efektif_satis": 51.1233
+   "efektif_alis": 50.9419,
+   "efektif_satis": 51.1461
   },
   "EUR": {
-   "efektif_alis": 55.2763,
-   "efektif_satis": 55.4978
+   "efektif_alis": 55.3476,
+   "efektif_satis": 55.5693
   }
  },
  "hava": {
   "İstanbul": {
-   "durum": "Hafif kar",
-   "max": 4.7,
-   "min": 0.4,
-   "yagis": 43
+   "durum": "Hafif yağmur",
+   "max": 7.4,
+   "min": 2.8,
+   "yagis": 98
   },
   "Ankara": {
    "durum": "Kapalı",
-   "max": -0.4,
-   "min": -4.0,
+   "max": 0.0,
+   "min": -3.6,
    "yagis": 10
   },
   "İzmir": {
-   "durum": "Açık",
-   "max": 8.3,
-   "min": -0.6,
-   "yagis": 0
+   "durum": "Kapalı",
+   "max": 9.6,
+   "min": -1.7,
+   "yagis": 8
   },
   "Bursa": {
-   "durum": "Hafif kar",
-   "max": 2.5,
-   "min": -0.8,
-   "yagis": 65
+   "durum": "Hafif yağmur",
+   "max": 5.5,
+   "min": -2.0,
+   "yagis": 100
   },
   "Antalya": {
-   "durum": "Açık",
-   "max": 11.5,
-   "min": 4.8,
+   "durum": "Parçalı bulutlu",
+   "max": 11.8,
+   "min": 2.3,
    "yagis": 0
   },
   "Gaziantep": {
-   "durum": "Açık",
-   "max": 2.1,
-   "min": -2.4,
+   "durum": "Parçalı bulutlu",
+   "max": 3.6,
+   "min": -3.3,
    "yagis": 0
   },
   "Mersin": {
-   "durum": "Parçalı bulutlu",
-   "max": 10.2,
-   "min": 0.7,
-   "yagis": 65
+   "durum": "Kapalı",
+   "max": 9.9,
+   "min": 1.7,
+   "yagis": 23
   },
   "Adana": {
-   "durum": "Parçalı bulutlu",
-   "max": 9.5,
-   "min": 0.6,
+   "durum": "Kapalı",
+   "max": 9.9,
+   "min": 1.7,
    "yagis": 3
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-08",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-09",
   "maddeler": [
    {
-    "baslik": "–– Eskişehir Osmangazi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-1.htm"
+    "baslik": "–– Türkiye Üniversite Hastaneleri Dayanıklılık Projesine İlişkin Olarak Uluslararası İmar ve Kalkınma Bankası ile İmzalanan Hibe Anlaşması",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-1.pdf"
    },
    {
-    "baslik": "–– İstanbul Beykent Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-2.htm"
+    "baslik": "–– İstanbul Kültür Üniversitesi Sürdürülebilir Kalkınma Uygulama ve Araştırma Merkezi Yönetmeliği",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-2.htm"
+   },
+   {
+    "baslik": "–– Danıştay Dördüncü Dairesine Ait Karar",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-3.pdf"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209.pdf"
  },
- "guncelleme": "2026-12-08T17:18+03:00",
+ "guncelleme": "2026-12-09T17:54+03:00",
  "hatalar": {}
 }
