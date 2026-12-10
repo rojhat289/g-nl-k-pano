@@ -1,84 +1,120 @@
 {
  "kurlar": {
-  "tarih": "09.12.2026",
-  "bulten": "2026/232",
+  "tarih": "10.12.2026",
+  "bulten": "2026/233",
   "USD": {
-   "efektif_alis": 50.9419,
-   "efektif_satis": 51.1461
+   "efektif_alis": 50.9678,
+   "efektif_satis": 51.172
   },
   "EUR": {
-   "efektif_alis": 55.3476,
-   "efektif_satis": 55.5693
+   "efektif_alis": 55.3867,
+   "efektif_satis": 55.6086
   }
  },
  "hava": {
   "İstanbul": {
    "durum": "Hafif yağmur",
-   "max": 7.4,
-   "min": 2.8,
-   "yagis": 98
+   "max": 10.1,
+   "min": 2.3,
+   "yagis": 100
   },
   "Ankara": {
    "durum": "Kapalı",
-   "max": 0.0,
-   "min": -3.6,
-   "yagis": 10
+   "max": 2.5,
+   "min": -4.8,
+   "yagis": 3
   },
   "İzmir": {
-   "durum": "Kapalı",
-   "max": 9.6,
-   "min": -1.7,
-   "yagis": 8
+   "durum": "Hafif yağmur",
+   "max": 13.0,
+   "min": 3.4,
+   "yagis": 78
   },
   "Bursa": {
-   "durum": "Hafif yağmur",
-   "max": 5.5,
-   "min": -2.0,
-   "yagis": 100
+   "durum": "Sağanak",
+   "max": 10.8,
+   "min": -0.6,
+   "yagis": 88
   },
   "Antalya": {
-   "durum": "Parçalı bulutlu",
-   "max": 11.8,
-   "min": 2.3,
+   "durum": "Kapalı",
+   "max": 13.7,
+   "min": 3.8,
    "yagis": 0
   },
   "Gaziantep": {
-   "durum": "Parçalı bulutlu",
-   "max": 3.6,
-   "min": -3.3,
+   "durum": "Hava kodu 85",
+   "max": 4.0,
+   "min": -2.7,
    "yagis": 0
   },
   "Mersin": {
    "durum": "Kapalı",
-   "max": 9.9,
-   "min": 1.7,
-   "yagis": 23
+   "max": 12.8,
+   "min": 2.0,
+   "yagis": 3
   },
   "Adana": {
    "durum": "Kapalı",
-   "max": 9.9,
-   "min": 1.7,
-   "yagis": 3
+   "max": 12.4,
+   "min": 1.6,
+   "yagis": 0
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-09",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-10",
   "maddeler": [
    {
-    "baslik": "–– Türkiye Üniversite Hastaneleri Dayanıklılık Projesine İlişkin Olarak Uluslararası İmar ve Kalkınma Bankası ile İmzalanan Hibe Anlaşması",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-1.pdf"
+    "baslik": "7599 Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
    },
    {
-    "baslik": "–– İstanbul Kültür Üniversitesi Sürdürülebilir Kalkınma Uygulama ve Araştırma Merkezi Yönetmeliği",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-2.htm"
+    "baslik": "–– 2022 Yılı Türkiye İçin Yıllık Eylem Planına Yönelik Finansman Anlaşmasına 1 No’lu Zeyilnamenin Onaylanması Hakkında Karar (Karar Sayısı: 12106)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-2.pdf"
    },
    {
-    "baslik": "–– Danıştay Dördüncü Dairesine Ait Karar",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-3.pdf"
+    "baslik": "–– 193 Sayılı Gelir Vergisi Kanununun 94 üncü Maddesinin İkinci Fıkrası ile 5520 Sayılı Kurumlar Vergisi Kanununun 30 uncu Maddesinin Yedinci Fıkrası Kapsamında Vergi Kesintisi Yapılacak Ülkeler ile Uygulanacak Vergi Kesintisi Oranlarının Belirlenmesine İlişkin Karar (Karar Sayısı: 12107)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-3.pdf"
+   },
+   {
+    "baslik": "–– Tarım Sigortaları Havuzu Tarafından 2026 Yılında Kapsama Alınacak Riskler, Ürünler ve Bölgeler ile Prim Desteği Oranlarına İlişkin Kararda Değişiklik Yapılmasına Dair Karar (Karar Sayısı: 12108)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-4.pdf"
+   },
+   {
+    "baslik": "–– Tarım Sigortaları Havuzu Tarafından 2027 Yılında Kapsama Alınacak Riskler, Ürünler ve Bölgeler ile Prim Desteği Oranlarına İlişkin Karar (Karar Sayısı: 12109)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-5.pdf"
+   },
+   {
+    "baslik": "–– Anayasa Mahkemesi Başkanlığına Muhterem İNCE’nin Seçilmesine Dair Karar",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-6.pdf"
+   },
+   {
+    "baslik": "–– Kamu Konutları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik (Karar Sayısı: 12110)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-7.pdf"
+   },
+   {
+    "baslik": "–– İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik (Karar Sayısı: 12111)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-8.pdf"
+   },
+   {
+    "baslik": "–– Basın İlân Kurumu Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-9.htm"
+   },
+   {
+    "baslik": "–– Muhasebat Genel Müdürlüğü Genel Tebliği (Sıra No: 71) Genel Yönetim Mali İstatistiklerinde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 101)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-10.htm"
+   },
+   {
+    "baslik": "–– 6102 Sayılı Türk Ticaret Kanununa Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-11.htm"
+   },
+   {
+    "baslik": "–– Gümrük Genel Tebliği (Gümrük İşlemleri) (Seri No: 219)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-12.htm"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.pdf"
  },
- "guncelleme": "2026-12-09T17:54+03:00",
+ "guncelleme": "2026-12-10T17:54+03:00",
  "hatalar": {}
 }
