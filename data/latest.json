@@ -13,120 +13,84 @@
  },
  "hava": {
   "İstanbul": {
-   "durum": "Hafif yağmur",
-   "max": 10.7,
-   "min": 8.5,
+   "durum": "Sağanak",
+   "max": 13.2,
+   "min": 4.9,
    "yagis": 100
   },
   "Ankara": {
-   "durum": "Hafif kar",
-   "max": 3.6,
-   "min": 0.2,
-   "yagis": 100
+   "durum": "Sağanak",
+   "max": 8.2,
+   "min": 0.3,
+   "yagis": 83
   },
   "İzmir": {
-   "durum": "Sağanak",
-   "max": 15.2,
-   "min": 8.3,
-   "yagis": 100
+   "durum": "Hafif yağmur",
+   "max": 16.1,
+   "min": 11.2,
+   "yagis": 83
   },
   "Bursa": {
    "durum": "Sağanak",
-   "max": 11.9,
-   "min": 3.5,
+   "max": 13.8,
+   "min": 0.0,
    "yagis": 100
   },
   "Antalya": {
-   "durum": "Sağanak",
-   "max": 16.5,
-   "min": 9.1,
-   "yagis": 78
+   "durum": "Gök gürültülü",
+   "max": 16.4,
+   "min": 11.8,
+   "yagis": 80
   },
   "Gaziantep": {
-   "durum": "Hava kodu 77",
-   "max": 1.8,
-   "min": -0.3,
-   "yagis": 100
-  },
-  "Mersin": {
-   "durum": "Hafif yağmur",
-   "max": 10.0,
-   "min": 8.3,
+   "durum": "Hafif kar",
+   "max": 3.2,
+   "min": 0.4,
    "yagis": 88
   },
+  "Mersin": {
+   "durum": "Sağanak",
+   "max": 12.3,
+   "min": 7.7,
+   "yagis": 98
+  },
   "Adana": {
-   "durum": "Hafif yağmur",
-   "max": 8.6,
-   "min": 7.1,
+   "durum": "Sağanak",
+   "max": 11.3,
+   "min": 7.9,
    "yagis": 100
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-11",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-12",
   "maddeler": [
    {
-    "baslik": "–– Çorum İli, Alaca İlçesinde Bulunan Bazı Yerlerde Arazi Toplulaştırması ve Tarla İçi Geliştirme Hizmetleri Yapılması Hakkında Karar (Karar Sayısı: 12112)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-1.pdf"
+    "baslik": "–– Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumuna Ait Boş Kadrolarda Değişiklik Yapılması Hakkında Karar (Karar: 2026/433)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-1.pdf"
    },
    {
-    "baslik": "–– Şanlıurfa İli, Eyyübiye İlçesi, Onikiler ve Şıhmaksut Mahalleleri Sınırları İçerisinde Bulunan Bazı Taşınmazlar ile Üzerlerindeki Muhdesatın, Eyyüp Peygamber Caddesinde Uygulama İmar Planına Göre Yapılacak Yol Genişletme Çalışmaları Kapsamında Şanlıurfa Büyükşehir Belediye Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12113)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-2.pdf"
+    "baslik": "–– Eğitim Süreçlerinin Güvenliği ile İlgili 2026/15 Sayılı Cumhurbaşkanlığı Genelgesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-2.pdf"
    },
    {
-    "baslik": "–– Mersin İli, Toroslar İlçesi Resulköy Mahallesi Sınırları İçerisinde Bulunan Bazı Taşınmazların, “Mersin-Tarsus Projesi (Pamukluk)” Kapsamında Bulunan Mersin Pamukluk Barajı İçmesuyu İsale Hattının Gerçekleştirilmesi Amacıyla Mersin Su ve Kanalizasyon İdaresi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12114)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-3.pdf"
+    "baslik": "–– Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-3.pdf"
    },
    {
-    "baslik": "–– 154 kV Emirgazi-Tuzgölü Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12115)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-4.pdf"
+    "baslik": "–– Sağlık Hizmetleri Fiyatlandırma Komisyonu Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-4.pdf"
    },
    {
-    "baslik": "–– Şanlıurfa İli, Haliliye İlçesi Sınırları İçerisinde Bulunan Bazı Taşınmazlar ile Üzerlerindeki Muhdesatın, Eyyübiye-Haliliye Hafif Raylı Sistem 1. Aşama Hattı ile Şanlıurfa Eğitim ve Araştırma Hastanesi Önü Katlı Kavşak Projesi Kapsamında Şanlıurfa Büyükşehir Belediye Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12116)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-5.pdf"
+    "baslik": "–– Enerji Piyasası Düzenleme Kurulunun 10/12/2026 Tarihli ve 15111, 15114 ve 15115 Sayılı Kararları",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-5.pdf"
    },
    {
-    "baslik": "–– Polietilen Tereftalat Cips İthalatında Korunma Önlemi Uygulanmasına İlişkin Karar (Karar Sayısı: 12117)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-6.pdf"
-   },
-   {
-    "baslik": "–– Resmi İlan Fiyatlarının Ekli Tarifede Gösterildiği Şekilde Tespit Edilmesi ile 24/12/2025 Tarihli ve 10768 Sayılı Cumhurbaşkanı Kararının Yürürlükten Kaldırılması Hakkında Karar (Karar Sayısı: 12118)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-7.pdf"
-   },
-   {
-    "baslik": "–– Cumhurbaşkanlığı Tarafından Yapılan Atamalar Hakkında Kararlar (Karar: 2026/415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-8.pdf"
-   },
-   {
-    "baslik": "–– Araçların Satış, Devir ve Tescil Hizmetlerinin Yürütülmesi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-9.htm"
-   },
-   {
-    "baslik": "–– Motorlu Araç Sigortalarında Hasar ve Tazminat İşlemlerine İlişkin Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-10.htm"
-   },
-   {
-    "baslik": "–– Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-11.htm"
-   },
-   {
-    "baslik": "–– Gemilerden Atık Alınması ve Atıkların Kontrolü Yönetmeliği Uyarınca Atık Alım Hizmetleri Kapsamında Uygulanacak Ücretler ve Esaslar Hakkında Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-12.htm"
-   },
-   {
-    "baslik": "–– 5300 Sayılı Tarım Ürünleri Lisanslı Depoculuk Kanununun 34 üncü Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-13.htm"
-   },
-   {
-    "baslik": "–– İthalatta Korunma Önlemlerine İlişkin Tebliğ (No: 2026/7)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-14.htm"
-   },
-   {
-    "baslik": "–– 4054 Sayılı Rekabetin Korunması Hakkında Kanunun 16 ncı Maddesinin Birinci Fıkrasında Öngörülen İdari Para Cezası Alt Sınırının 31/12/2027 Tarihine Kadar Geçerli Olmak Üzere Artırılmasına İlişkin Tebliğ (No: 2027/1)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-15.htm"
+    "baslik": "–– Danıştay Yedinci Dairesine Ait Karar",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-6.pdf"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212.pdf"
  },
- "guncelleme": "2026-12-11T17:47+03:00",
+ "guncelleme": "2026-12-12T17:25+03:00",
  "hatalar": {}
 }
