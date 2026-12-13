@@ -13,84 +13,80 @@
  },
  "hava": {
   "İstanbul": {
-   "durum": "Sağanak",
-   "max": 13.2,
-   "min": 4.9,
+   "durum": "Hafif yağmur",
+   "max": 7.1,
+   "min": 2.2,
    "yagis": 100
   },
   "Ankara": {
-   "durum": "Sağanak",
-   "max": 8.2,
-   "min": 0.3,
-   "yagis": 83
+   "durum": "Hafif yağmur",
+   "max": 8.3,
+   "min": -0.3,
+   "yagis": 100
   },
   "İzmir": {
-   "durum": "Hafif yağmur",
-   "max": 16.1,
-   "min": 11.2,
-   "yagis": 83
+   "durum": "Yağmurlu",
+   "max": 13.8,
+   "min": 3.1,
+   "yagis": 100
   },
   "Bursa": {
    "durum": "Sağanak",
-   "max": 13.8,
-   "min": 0.0,
+   "max": 5.7,
+   "min": 0.3,
    "yagis": 100
   },
   "Antalya": {
-   "durum": "Gök gürültülü",
-   "max": 16.4,
-   "min": 11.8,
-   "yagis": 80
+   "durum": "Sağanak",
+   "max": 16.0,
+   "min": 12.3,
+   "yagis": 93
   },
   "Gaziantep": {
-   "durum": "Hafif kar",
-   "max": 3.2,
-   "min": 0.4,
-   "yagis": 88
+   "durum": "Hafif yağmur",
+   "max": 7.8,
+   "min": 3.4,
+   "yagis": 18
   },
   "Mersin": {
    "durum": "Sağanak",
-   "max": 12.3,
-   "min": 7.7,
-   "yagis": 98
+   "max": 13.6,
+   "min": 11.1,
+   "yagis": 100
   },
   "Adana": {
    "durum": "Sağanak",
-   "max": 11.3,
-   "min": 7.9,
-   "yagis": 100
+   "max": 13.6,
+   "min": 10.0,
+   "yagis": 83
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-12",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-13",
   "maddeler": [
    {
-    "baslik": "–– Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumuna Ait Boş Kadrolarda Değişiklik Yapılması Hakkında Karar (Karar: 2026/433)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-1.pdf"
+    "baslik": "–– Birleşmiş Milletler Güvenlik Konseyinin 1267 (1999), 1988 (2011), 1989 (2011) ve 2253 (2015) Sayılı Kararlarıyla Listelenen Kişi, Kuruluş veya Organizasyonların Tasarrufunda Bulunan Malvarlığının Dondurulması Hakkındaki 30/9/2013 Tarihli ve 2013/5428 Sayılı Bakanlar Kurulu Kararının Eki (1) Sayılı Listede Değişiklik Yapılmasına İlişkin Karar (Karar Sayısı: 12128)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-1.pdf"
    },
    {
-    "baslik": "–– Eğitim Süreçlerinin Güvenliği ile İlgili 2026/15 Sayılı Cumhurbaşkanlığı Genelgesi",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-2.pdf"
+    "baslik": "–– 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (A) Cetvelinde Yer Alan Bazı Mallara Uygulanacak Asgari Maktu Vergi Tutarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12129)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-2.pdf"
    },
    {
-    "baslik": "–– Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-3.pdf"
+    "baslik": "–– Cumhurbaşkanlığına, Cumhurbaşkanı Yardımcısı Cevdet YILMAZ’ın Vekâlet Etmesine Dair Tezkere",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-3.pdf"
    },
    {
-    "baslik": "–– Sağlık Hizmetleri Fiyatlandırma Komisyonu Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-4.pdf"
+    "baslik": "–– İstanbul Medeniyet Üniversitesi Lisansüstü Eğitim Enstitüsü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-4.htm"
    },
    {
-    "baslik": "–– Enerji Piyasası Düzenleme Kurulunun 10/12/2026 Tarihli ve 15111, 15114 ve 15115 Sayılı Kararları",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-5.pdf"
-   },
-   {
-    "baslik": "–– Danıştay Yedinci Dairesine Ait Karar",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-6.pdf"
+    "baslik": "–– Ulusal Meslek Standartlarına Dair Tebliğde Değişiklik Yapılmasına İlişkin Tebliğ (No: 2026/14)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-5.htm"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213.pdf"
  },
- "guncelleme": "2026-12-12T17:25+03:00",
+ "guncelleme": "2026-12-13T17:26+03:00",
  "hatalar": {}
 }
