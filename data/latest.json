@@ -1,92 +1,104 @@
 {
  "kurlar": {
-  "tarih": "11.12.2026",
-  "bulten": "2026/234",
+  "tarih": "14.12.2026",
+  "bulten": "2026/235",
   "USD": {
-   "efektif_alis": 50.983,
-   "efektif_satis": 51.1873
+   "efektif_alis": 51.1025,
+   "efektif_satis": 51.3073
   },
   "EUR": {
-   "efektif_alis": 55.1581,
-   "efektif_satis": 55.3792
+   "efektif_alis": 55.0144,
+   "efektif_satis": 55.2349
   }
  },
  "hava": {
   "İstanbul": {
-   "durum": "Hafif yağmur",
-   "max": 7.1,
-   "min": 2.2,
-   "yagis": 100
+   "durum": "Kapalı",
+   "max": 7.7,
+   "min": 1.7,
+   "yagis": 0
   },
   "Ankara": {
-   "durum": "Hafif yağmur",
-   "max": 8.3,
-   "min": -0.3,
-   "yagis": 100
+   "durum": "Kapalı",
+   "max": 3.0,
+   "min": -2.2,
+   "yagis": 0
   },
   "İzmir": {
-   "durum": "Yağmurlu",
-   "max": 13.8,
-   "min": 3.1,
-   "yagis": 100
+   "durum": "Sisli",
+   "max": 10.7,
+   "min": -1.0,
+   "yagis": 0
   },
   "Bursa": {
-   "durum": "Sağanak",
-   "max": 5.7,
-   "min": 0.3,
-   "yagis": 100
+   "durum": "Kapalı",
+   "max": 7.0,
+   "min": -2.0,
+   "yagis": 0
   },
   "Antalya": {
-   "durum": "Sağanak",
-   "max": 16.0,
-   "min": 12.3,
-   "yagis": 93
+   "durum": "Kapalı",
+   "max": 16.8,
+   "min": 10.6,
+   "yagis": 0
   },
   "Gaziantep": {
    "durum": "Hafif yağmur",
-   "max": 7.8,
-   "min": 3.4,
-   "yagis": 18
+   "max": 6.8,
+   "min": 4.3,
+   "yagis": 68
   },
   "Mersin": {
-   "durum": "Sağanak",
-   "max": 13.6,
-   "min": 11.1,
+   "durum": "Yağmurlu",
+   "max": 13.9,
+   "min": 11.0,
    "yagis": 100
   },
   "Adana": {
-   "durum": "Sağanak",
-   "max": 13.6,
-   "min": 10.0,
-   "yagis": 83
+   "durum": "Hafif yağmur",
+   "max": 13.1,
+   "min": 10.3,
+   "yagis": 100
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-13",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-14",
   "maddeler": [
    {
-    "baslik": "–– Birleşmiş Milletler Güvenlik Konseyinin 1267 (1999), 1988 (2011), 1989 (2011) ve 2253 (2015) Sayılı Kararlarıyla Listelenen Kişi, Kuruluş veya Organizasyonların Tasarrufunda Bulunan Malvarlığının Dondurulması Hakkındaki 30/9/2013 Tarihli ve 2013/5428 Sayılı Bakanlar Kurulu Kararının Eki (1) Sayılı Listede Değişiklik Yapılmasına İlişkin Karar (Karar Sayısı: 12128)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-1.pdf"
+    "baslik": "–– Abdullah Gül Üniversitesi Lisans Eğitim Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-1.htm"
    },
    {
-    "baslik": "–– 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (A) Cetvelinde Yer Alan Bazı Mallara Uygulanacak Asgari Maktu Vergi Tutarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12129)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-2.pdf"
+    "baslik": "–– İstanbul Sabahattin Zaim Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-2.htm"
    },
    {
-    "baslik": "–– Cumhurbaşkanlığına, Cumhurbaşkanı Yardımcısı Cevdet YILMAZ’ın Vekâlet Etmesine Dair Tezkere",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-3.pdf"
+    "baslik": "–– Nuh Naci Yazgan Üniversitesi Diş Hekimliği Fakültesi Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-3.htm"
    },
    {
-    "baslik": "–– İstanbul Medeniyet Üniversitesi Lisansüstü Eğitim Enstitüsü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-4.htm"
+    "baslik": "–– 2026 Yılı Kasım Ayına Ait Dahilde İşleme İzin Belgelerinin (D1) Listesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-4.pdf"
    },
    {
-    "baslik": "–– Ulusal Meslek Standartlarına Dair Tebliğde Değişiklik Yapılmasına İlişkin Tebliğ (No: 2026/14)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-5.htm"
+    "baslik": "–– 2026 Yılı Kasım Ayına Ait Yurt İçi Satış ve Teslim Belgelerinin (D3) Listesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-5.pdf"
+   },
+   {
+    "baslik": "–– 2026 Yılı Kasım Ayına Ait Hariçte İşleme İzin Belgelerinin (H1) Listesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-6.pdf"
+   },
+   {
+    "baslik": "–– 2026 Yılı Kasım Ayına Ait Firma Talebine İstinaden İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-7.pdf"
+   },
+   {
+    "baslik": "–– 2026 Yılı Kasım Ayına Ait Resen İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-8.pdf"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214.pdf"
  },
- "guncelleme": "2026-12-13T17:26+03:00",
+ "guncelleme": "2026-12-14T17:53+03:00",
  "hatalar": {}
 }
