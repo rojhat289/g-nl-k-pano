@@ -1,14 +1,14 @@
 {
  "kurlar": {
-  "tarih": "14.12.2026",
-  "bulten": "2026/235",
+  "tarih": "15.12.2026",
+  "bulten": "2026/236",
   "USD": {
-   "efektif_alis": 51.1025,
-   "efektif_satis": 51.3073
+   "efektif_alis": 51.1274,
+   "efektif_satis": 51.3322
   },
   "EUR": {
-   "efektif_alis": 55.0144,
-   "efektif_satis": 55.2349
+   "efektif_alis": 54.8916,
+   "efektif_satis": 55.1116
   }
  },
  "hava": {
@@ -62,43 +62,53 @@
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-14",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-15",
   "maddeler": [
    {
-    "baslik": "–– Abdullah Gül Üniversitesi Lisans Eğitim Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-1.htm"
+    "baslik": "–– Adlî ve Önleme Aramaları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-1.htm"
    },
    {
-    "baslik": "–– İstanbul Sabahattin Zaim Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-2.htm"
+    "baslik": "–– Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortasında Tarife Uygulama Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-2.htm"
    },
    {
-    "baslik": "–– Nuh Naci Yazgan Üniversitesi Diş Hekimliği Fakültesi Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-3.htm"
+    "baslik": "–– Sigorta ve Reasürans ile Emeklilik Şirketlerinin Mali Bünyelerine İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-3.htm"
    },
    {
-    "baslik": "–– 2026 Yılı Kasım Ayına Ait Dahilde İşleme İzin Belgelerinin (D1) Listesi",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-4.pdf"
+    "baslik": "–– Sigorta ve Reasürans ile Emeklilik Şirketlerinin Sermaye Yeterliliklerinin Ölçülmesine ve Değerlendirilmesine İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-4.htm"
    },
    {
-    "baslik": "–– 2026 Yılı Kasım Ayına Ait Yurt İçi Satış ve Teslim Belgelerinin (D3) Listesi",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-5.pdf"
+    "baslik": "–– Sigorta ve Reasürans ile Emeklilik Şirketlerinin Teknik Karşılıklarına ve Bu Karşılıkların Yatırılacağı Varlıklara İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-5.htm"
    },
    {
-    "baslik": "–– 2026 Yılı Kasım Ayına Ait Hariçte İşleme İzin Belgelerinin (H1) Listesi",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-6.pdf"
+    "baslik": "–– Milli Emlak Genel Tebliği (Sıra No: 334)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 427)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-6.htm"
    },
    {
-    "baslik": "–– 2026 Yılı Kasım Ayına Ait Firma Talebine İstinaden İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-7.pdf"
+    "baslik": "–– 5957 Sayılı Sebze ve Meyveler ile Yeterli Arz ve Talep Derinliği Bulunan Diğer Malların Ticaretinin Düzenlenmesi Hakkında Kanunun 10 uncu Maddesinde Yer Alan Parasal Sınırların Artırılmasına İlişkin Tebliğ",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-7.htm"
    },
    {
-    "baslik": "–– 2026 Yılı Kasım Ayına Ait Resen İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-8.pdf"
+    "baslik": "–– Gümrük Genel Tebliği (Gümrük İşlemleri) (Seri No: 102)’nde Değişiklik Yapılmasına Dair Tebliğ (Gümrük İşlemleri) (Seri No: 220)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-8.htm"
+   },
+   {
+    "baslik": "–– Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarında Değişiklik Yapılmasına Dair Genel Şartlar",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-9.htm"
+   },
+   {
+    "baslik": "–– Danıştay Dördüncü Dairesine Ait Karar",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-10.pdf"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215.pdf"
  },
- "guncelleme": "2026-12-14T17:53+03:00",
- "hatalar": {}
+ "guncelleme": "2026-12-15T17:50+03:00",
+ "hatalar": {
+  "hava": "HTTPError: HTTP Error 429: Too Many Requests"
+ }
 }
