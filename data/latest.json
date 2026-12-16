@@ -1,114 +1,124 @@
 {
  "kurlar": {
-  "tarih": "15.12.2026",
-  "bulten": "2026/236",
+  "tarih": "16.12.2026",
+  "bulten": "2026/237",
   "USD": {
-   "efektif_alis": 51.1274,
-   "efektif_satis": 51.3322
+   "efektif_alis": 51.1525,
+   "efektif_satis": 51.3575
   },
   "EUR": {
-   "efektif_alis": 54.8916,
-   "efektif_satis": 55.1116
+   "efektif_alis": 54.8466,
+   "efektif_satis": 55.0663
   }
  },
  "hava": {
   "İstanbul": {
-   "durum": "Kapalı",
-   "max": 7.7,
-   "min": 1.7,
-   "yagis": 0
+   "durum": "Hafif yağmur",
+   "max": 6.6,
+   "min": 0.9,
+   "yagis": 55
   },
   "Ankara": {
    "durum": "Kapalı",
-   "max": 3.0,
-   "min": -2.2,
-   "yagis": 0
-  },
-  "İzmir": {
-   "durum": "Sisli",
-   "max": 10.7,
-   "min": -1.0,
-   "yagis": 0
-  },
-  "Bursa": {
-   "durum": "Kapalı",
-   "max": 7.0,
+   "max": 4.2,
    "min": -2.0,
    "yagis": 0
   },
-  "Antalya": {
-   "durum": "Kapalı",
-   "max": 16.8,
-   "min": 10.6,
+  "İzmir": {
+   "durum": "Az bulutlu",
+   "max": 11.7,
+   "min": 1.7,
    "yagis": 0
   },
-  "Gaziantep": {
+  "Bursa": {
    "durum": "Hafif yağmur",
-   "max": 6.8,
-   "min": 4.3,
-   "yagis": 68
+   "max": 7.0,
+   "min": 0.3,
+   "yagis": 100
+  },
+  "Antalya": {
+   "durum": "Kapalı",
+   "max": 15.7,
+   "min": 9.4,
+   "yagis": 3
+  },
+  "Gaziantep": {
+   "durum": "Kapalı",
+   "max": 8.1,
+   "min": 4.0,
+   "yagis": 28
   },
   "Mersin": {
    "durum": "Yağmurlu",
-   "max": 13.9,
-   "min": 11.0,
+   "max": 16.7,
+   "min": 9.5,
    "yagis": 100
   },
   "Adana": {
    "durum": "Hafif yağmur",
-   "max": 13.1,
-   "min": 10.3,
-   "yagis": 100
+   "max": 15.8,
+   "min": 7.3,
+   "yagis": 28
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-15",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-16",
   "maddeler": [
    {
-    "baslik": "–– Adlî ve Önleme Aramaları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-1.htm"
+    "baslik": "–– Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12131)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-1.pdf"
    },
    {
-    "baslik": "–– Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortasında Tarife Uygulama Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-2.htm"
+    "baslik": "–– 4749 Sayılı Kanun Kapsamında Dış Finansman Sağlanmasına İlişkin Usul ve Esaslar Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-11.htm"
    },
    {
-    "baslik": "–– Sigorta ve Reasürans ile Emeklilik Şirketlerinin Mali Bünyelerine İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-3.htm"
+    "baslik": "–– 2521 Sayılı Avda ve Sporda Kullanılan Tüfekler, Nişan Tabancaları ve Av Bıçaklarının Yapımı, Alımı, Satımı ve Bulundurulmasına Dair Kanunun Uygulanmasına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-12.htm"
    },
    {
-    "baslik": "–– Sigorta ve Reasürans ile Emeklilik Şirketlerinin Sermaye Yeterliliklerinin Ölçülmesine ve Değerlendirilmesine İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-4.htm"
+    "baslik": "–– Millî Savunma Üniversitesi Harp Okulları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-2.htm"
    },
    {
-    "baslik": "–– Sigorta ve Reasürans ile Emeklilik Şirketlerinin Teknik Karşılıklarına ve Bu Karşılıkların Yatırılacağı Varlıklara İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-5.htm"
+    "baslik": "–– Sigorta ve Reasürans Şirketleri ile Emeklilik Şirketlerinin Finansal Raporlamaları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-3.htm"
    },
    {
-    "baslik": "–– Milli Emlak Genel Tebliği (Sıra No: 334)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 427)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-6.htm"
+    "baslik": "–– Ormancılık Faaliyetlerinde Kullanılacak Damga veya Damga Yerine Geçecek İşaretlere Ait Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-4.htm"
    },
    {
-    "baslik": "–– 5957 Sayılı Sebze ve Meyveler ile Yeterli Arz ve Talep Derinliği Bulunan Diğer Malların Ticaretinin Düzenlenmesi Hakkında Kanunun 10 uncu Maddesinde Yer Alan Parasal Sınırların Artırılmasına İlişkin Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-7.htm"
+    "baslik": "–– Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-5.htm"
    },
    {
-    "baslik": "–– Gümrük Genel Tebliği (Gümrük İşlemleri) (Seri No: 102)’nde Değişiklik Yapılmasına Dair Tebliğ (Gümrük İşlemleri) (Seri No: 220)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-8.htm"
+    "baslik": "–– Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-6.htm"
    },
    {
-    "baslik": "–– Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarında Değişiklik Yapılmasına Dair Genel Şartlar",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-9.htm"
+    "baslik": "–– 6563 Sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanunun 12 nci Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-7.htm"
    },
    {
-    "baslik": "–– Danıştay Dördüncü Dairesine Ait Karar",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-10.pdf"
+    "baslik": "–– 6585 Sayılı Perakende Ticaretin Düzenlenmesi Hakkında Kanunun 18 inci Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-8.htm"
+   },
+   {
+    "baslik": "–– Zorunlu Karşılıklar Hakkında Tebliğ (Sayı: 2013/15)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/13)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-13.htm"
+   },
+   {
+    "baslik": "–– Sigorta ve Reasürans ile Emeklilik Şirketlerinin Finansal Tablolarının Sunumu Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-9.htm"
+   },
+   {
+    "baslik": "–– Sigortacılık Tekdüzen Hesap Planı ve İzahnamesi Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-10.htm"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216.pdf"
  },
- "guncelleme": "2026-12-15T17:50+03:00",
- "hatalar": {
-  "hava": "HTTPError: HTTP Error 429: Too Many Requests"
- }
+ "guncelleme": "2026-12-16T16:53+03:00",
+ "hatalar": {}
 }
