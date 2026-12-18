@@ -1,130 +1,124 @@
 {
  "kurlar": {
-  "tarih": "16.12.2026",
-  "bulten": "2026/237",
+  "tarih": "18.12.2026",
+  "bulten": "2026/239",
   "USD": {
-   "efektif_alis": 51.1525,
-   "efektif_satis": 51.3575
+   "efektif_alis": 51.1959,
+   "efektif_satis": 51.4011
   },
   "EUR": {
-   "efektif_alis": 54.8466,
-   "efektif_satis": 55.0663
+   "efektif_alis": 54.8948,
+   "efektif_satis": 55.1148
   }
  },
  "hava": {
   "İstanbul": {
-   "durum": "Parçalı bulutlu",
-   "max": 8.1,
-   "min": 0.1,
+   "durum": "Kapalı",
+   "max": 11.5,
+   "min": 2.8,
    "yagis": 0
   },
   "Ankara": {
    "durum": "Parçalı bulutlu",
-   "max": 2.0,
-   "min": -3.8,
+   "max": 3.8,
+   "min": -4.6,
    "yagis": 0
   },
   "İzmir": {
-   "durum": "Açık",
-   "max": 13.3,
-   "min": -0.8,
+   "durum": "Kapalı",
+   "max": 16.3,
+   "min": 2.7,
    "yagis": 0
   },
   "Bursa": {
-   "durum": "Az bulutlu",
-   "max": 7.2,
-   "min": -3.2,
+   "durum": "Kapalı",
+   "max": 13.3,
+   "min": 0.4,
    "yagis": 0
   },
   "Antalya": {
    "durum": "Açık",
-   "max": 17.2,
-   "min": 8.2,
-   "yagis": 0
-  },
-  "Gaziantep": {
-   "durum": "Hafif yağmur",
-   "max": 5.8,
-   "min": 1.3,
-   "yagis": 83
-  },
-  "Mersin": {
-   "durum": "Kapalı",
-   "max": 13.6,
+   "max": 17.4,
    "min": 5.8,
    "yagis": 0
   },
+  "Gaziantep": {
+   "durum": "Açık",
+   "max": 6.9,
+   "min": 0.6,
+   "yagis": 0
+  },
+  "Mersin": {
+   "durum": "Az bulutlu",
+   "max": 13.8,
+   "min": 3.8,
+   "yagis": 0
+  },
   "Adana": {
-   "durum": "Kapalı",
-   "max": 12.7,
-   "min": 4.1,
+   "durum": "Açık",
+   "max": 14.1,
+   "min": 1.7,
    "yagis": 0
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-17",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-18",
   "maddeler": [
    {
-    "baslik": "–– Hâkimler ve Savcılar Kurulu Genel Kurulunun 16/12/2026 Tarihli ve 1771 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-1.pdf"
+    "baslik": "–– Defterdarlıkların Kuruluş ve Görev Yönetmeliği",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-1.htm"
    },
    {
-    "baslik": "–– Türk Silahlı Kuvvetlerinde, Jandarma Genel Komutanlığında ve Sahil Güvenlik Komutanlığında İlk Nasıp İstihkakına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-2.htm"
+    "baslik": "–– Tahıl Tohumu Sertifikasyonu ve Pazarlaması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-2.htm"
    },
    {
-    "baslik": "–– Doğal Çiçek Soğanlarının 2027 Yılı İhracat Listesi Hakkında Tebliğ (No: 2026/32)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-3.htm"
+    "baslik": "–– Ticaret Bakanlığı Taşra Teşkilatı Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-3.htm"
    },
    {
-    "baslik": "–– Reeskont ve Avans İşlemlerinde Uygulanacak Faiz Oranlarının Tespiti",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-4.pdf"
+    "baslik": "–– Ticaret Bakanlığı Yer Değiştirme Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-4.htm"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2024/150, K: 2026/65 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-5.pdf"
+    "baslik": "–– Orman Ürünlerinin Satış Usul ve Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-5.htm"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2026/22, K: 2026/179 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-6.pdf"
+    "baslik": "–– 2872 Sayılı Çevre Kanunu Uyarınca Alınacak Geri Kazanım Katılım Payı Tutarlarına İlişkin Tebliğ (2027/1)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-6.htm"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 29/9/2026 Tarihli ve E: 2026/115, K: 2026/215 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-7.pdf"
+    "baslik": "–– Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 2/7/2026 Tarihli ve 2024/22450 Başvuru Numaralı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-8.pdf"
+    "baslik": "–– Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/14)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-8.htm"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 17/9/2026 Tarihli ve 2024/43621 Başvuru Numaralı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-9.pdf"
+    "baslik": "–– Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve Esaslar Hakkında Tebliğ (Sayı: 2020/7)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/15)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-9.htm"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 17/6/2026 Tarihli ve 2024/59944 Başvuru Numaralı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-10.pdf"
+    "baslik": "–– Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/16)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-10.htm"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 30/6/2026 Tarihli ve 2021/65313 Başvuru Numaralı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-11.pdf"
+    "baslik": "–– 7381 Sayılı Nükleer Düzenleme Kanununun 25 inci Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezalarına İlişkin Tebliğ",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-11.htm"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 1/7/2026 Tarihli ve 2020/23815 Başvuru Numaralı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-12.pdf"
+    "baslik": "–– Tasarruf Mevduatı Sigorta Fonu Fon Kurulunun 03/12/2026 Tarihli ve 2026/880 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-12.pdf"
    },
    {
-    "baslik": "–– Anayasa Mahkemesinin 21/7/2026 Tarihli ve 2023/7204 Başvuru Numaralı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-13.pdf"
-   },
-   {
-    "baslik": "–– Anayasa Mahkemesinin 22/7/2026 Tarihli ve 2022/94960 Başvuru Numaralı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-14.pdf"
+    "baslik": "–– Yargıtay 9. Hukuk Dairesine Ait Kararlar",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-13.pdf"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218.pdf"
  },
- "guncelleme": "2026-12-17T16:53+03:00",
- "hatalar": {
-  "kurlar": "URLError: <urlopen error [Errno 101] Network is unreachable>"
- }
+ "guncelleme": "2026-12-18T21:01+03:00",
+ "hatalar": {}
 }
