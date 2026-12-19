@@ -14,111 +14,87 @@
  "hava": {
   "İstanbul": {
    "durum": "Kapalı",
-   "max": 11.5,
-   "min": 2.8,
-   "yagis": 0
+   "max": 13.1,
+   "min": 6.2,
+   "yagis": 3
   },
   "Ankara": {
-   "durum": "Parçalı bulutlu",
-   "max": 3.8,
-   "min": -4.6,
+   "durum": "Kapalı",
+   "max": 2.8,
+   "min": -4.7,
    "yagis": 0
   },
   "İzmir": {
    "durum": "Kapalı",
-   "max": 16.3,
-   "min": 2.7,
-   "yagis": 0
+   "max": 17.3,
+   "min": 3.3,
+   "yagis": 3
   },
   "Bursa": {
    "durum": "Kapalı",
-   "max": 13.3,
-   "min": 0.4,
+   "max": 14.8,
+   "min": 2.4,
    "yagis": 0
   },
   "Antalya": {
-   "durum": "Açık",
-   "max": 17.4,
-   "min": 5.8,
-   "yagis": 0
+   "durum": "Kapalı",
+   "max": 15.5,
+   "min": 6.9,
+   "yagis": 5
   },
   "Gaziantep": {
-   "durum": "Açık",
-   "max": 6.9,
-   "min": 0.6,
+   "durum": "Kapalı",
+   "max": 11.5,
+   "min": -1.0,
    "yagis": 0
   },
   "Mersin": {
-   "durum": "Az bulutlu",
-   "max": 13.8,
-   "min": 3.8,
+   "durum": "Kapalı",
+   "max": 14.5,
+   "min": 3.9,
    "yagis": 0
   },
   "Adana": {
-   "durum": "Açık",
-   "max": 14.1,
-   "min": 1.7,
+   "durum": "Sisli",
+   "max": 14.4,
+   "min": 0.5,
    "yagis": 0
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-18",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-19",
   "maddeler": [
    {
-    "baslik": "–– Defterdarlıkların Kuruluş ve Görev Yönetmeliği",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-1.htm"
+    "baslik": "–– Aile ve Sosyal Hizmetler Bakanlığı Disiplin Amirleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-1.htm"
    },
    {
-    "baslik": "–– Tahıl Tohumu Sertifikasyonu ve Pazarlaması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-2.htm"
+    "baslik": "–– Yapı Müteahhitlerinin Sınıflandırılması ve Kayıtlarının Tutulması Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-2.htm"
    },
    {
-    "baslik": "–– Ticaret Bakanlığı Taşra Teşkilatı Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-3.htm"
+    "baslik": "–– Karayolları Trafik Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-3.htm"
    },
    {
-    "baslik": "–– Ticaret Bakanlığı Yer Değiştirme Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-4.htm"
+    "baslik": "–– Elektrik Piyasası Yan Hizmetler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-4.htm"
    },
    {
-    "baslik": "–– Orman Ürünlerinin Satış Usul ve Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-5.htm"
+    "baslik": "–– Resmî İlan ve Reklam Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-5.htm"
    },
    {
-    "baslik": "–– 2872 Sayılı Çevre Kanunu Uyarınca Alınacak Geri Kazanım Katılım Payı Tutarlarına İlişkin Tebliğ (2027/1)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-6.htm"
+    "baslik": "–– Sperma Üretimine Dair Tebliğ (No: 2026/4)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-6.htm"
    },
    {
-    "baslik": "–– Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm"
-   },
-   {
-    "baslik": "–– Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/14)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-8.htm"
-   },
-   {
-    "baslik": "–– Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve Esaslar Hakkında Tebliğ (Sayı: 2020/7)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/15)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-9.htm"
-   },
-   {
-    "baslik": "–– Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/16)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-10.htm"
-   },
-   {
-    "baslik": "–– 7381 Sayılı Nükleer Düzenleme Kanununun 25 inci Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezalarına İlişkin Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-11.htm"
-   },
-   {
-    "baslik": "–– Tasarruf Mevduatı Sigorta Fonu Fon Kurulunun 03/12/2026 Tarihli ve 2026/880 Sayılı Kararı",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-12.pdf"
-   },
-   {
-    "baslik": "–– Yargıtay 9. Hukuk Dairesine Ait Kararlar",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-13.pdf"
+    "baslik": "–– Enerji Piyasası Düzenleme Kurulunun 17/12/2026 Tarihli ve 15132, 15135, 15136, 15137, 15138, 15139, 15140, 15141 ve 15142 Sayılı Kararları",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-7.pdf"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219.pdf"
  },
- "guncelleme": "2026-12-18T21:01+03:00",
+ "guncelleme": "2026-12-19T20:29+03:00",
  "hatalar": {}
 }
