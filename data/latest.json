@@ -1,80 +1,84 @@
 {
  "kurlar": {
-  "tarih": "18.12.2026",
-  "bulten": "2026/239",
+  "tarih": "21.12.2026",
+  "bulten": "2026/240",
   "USD": {
-   "efektif_alis": 51.1959,
-   "efektif_satis": 51.4011
+   "efektif_alis": 51.3122,
+   "efektif_satis": 51.5178
   },
   "EUR": {
-   "efektif_alis": 54.8948,
-   "efektif_satis": 55.1148
+   "efektif_alis": 54.8625,
+   "efektif_satis": 55.0824
   }
  },
  "hava": {
   "İstanbul": {
-   "durum": "Kapalı",
-   "max": 15.9,
-   "min": 12.3,
-   "yagis": 30
+   "durum": "Hafif yağmur",
+   "max": 15.0,
+   "min": 10.3,
+   "yagis": 73
   },
   "Ankara": {
-   "durum": "Sisli",
-   "max": 7.6,
-   "min": -1.3,
-   "yagis": 0
+   "durum": "Hafif yağmur",
+   "max": 5.9,
+   "min": -0.2,
+   "yagis": 80
   },
   "İzmir": {
-   "durum": "Kapalı",
-   "max": 19.0,
-   "min": 12.3,
-   "yagis": 3
+   "durum": "Sağanak",
+   "max": 16.8,
+   "min": 13.1,
+   "yagis": 88
   },
   "Bursa": {
-   "durum": "Kapalı",
-   "max": 18.4,
-   "min": 7.7,
-   "yagis": 0
+   "durum": "Hafif yağmur",
+   "max": 16.0,
+   "min": 6.7,
+   "yagis": 85
   },
   "Antalya": {
-   "durum": "Kapalı",
-   "max": 18.0,
-   "min": 11.8,
-   "yagis": 3
+   "durum": "Sağanak",
+   "max": 16.5,
+   "min": 10.5,
+   "yagis": 73
   },
   "Gaziantep": {
    "durum": "Kapalı",
-   "max": 9.7,
-   "min": 1.3,
+   "max": 10.0,
+   "min": 0.4,
    "yagis": 0
   },
   "Mersin": {
    "durum": "Kapalı",
-   "max": 16.2,
-   "min": 6.7,
-   "yagis": 0
+   "max": 17.0,
+   "min": 7.0,
+   "yagis": 3
   },
   "Adana": {
    "durum": "Kapalı",
-   "max": 16.0,
+   "max": 16.6,
    "min": 3.4,
    "yagis": 0
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-20",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-22",
   "maddeler": [
    {
-    "baslik": "–– Hafif Çelik Binaların Tasarım, Hesap ve Yapım Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220-1.htm"
+    "baslik": "–– Ulusal Gıda Referans Laboratuvar Müdürlüğünün Görev Yetki ve Sorumlulukları ile Çalışma Usul ve Esaslarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-1.htm"
    },
    {
-    "baslik": "–– Kahramanmaraş Sütçü İmam Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220-2.htm"
+    "baslik": "–– Engelli Bireylere Yönelik Sınav Uygulamalarında ve Engelli Kontenjanında Aranacak Sağlık Şartlarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-2.htm"
+   },
+   {
+    "baslik": "–– Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-3.htm"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222.pdf"
  },
- "guncelleme": "2026-12-20T20:39+03:00",
+ "guncelleme": "2026-12-22T00:36+03:00",
  "hatalar": {}
 }
