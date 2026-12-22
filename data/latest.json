@@ -1,63 +1,63 @@
 {
  "kurlar": {
-  "tarih": "21.12.2026",
-  "bulten": "2026/240",
+  "tarih": "22.12.2026",
+  "bulten": "2026/241",
   "USD": {
-   "efektif_alis": 51.3122,
-   "efektif_satis": 51.5178
+   "efektif_alis": 51.3385,
+   "efektif_satis": 51.5442
   },
   "EUR": {
-   "efektif_alis": 54.8625,
-   "efektif_satis": 55.0824
+   "efektif_alis": 54.9249,
+   "efektif_satis": 55.145
   }
  },
  "hava": {
   "İstanbul": {
    "durum": "Hafif yağmur",
-   "max": 15.0,
-   "min": 10.3,
-   "yagis": 73
+   "max": 15.8,
+   "min": 10.5,
+   "yagis": 85
   },
   "Ankara": {
    "durum": "Hafif yağmur",
-   "max": 5.9,
-   "min": -0.2,
-   "yagis": 80
+   "max": 7.0,
+   "min": -1.4,
+   "yagis": 78
   },
   "İzmir": {
-   "durum": "Sağanak",
-   "max": 16.8,
-   "min": 13.1,
+   "durum": "Hafif yağmur",
+   "max": 17.7,
+   "min": 13.7,
    "yagis": 88
   },
   "Bursa": {
    "durum": "Hafif yağmur",
-   "max": 16.0,
-   "min": 6.7,
-   "yagis": 85
+   "max": 16.4,
+   "min": 4.8,
+   "yagis": 90
   },
   "Antalya": {
    "durum": "Sağanak",
-   "max": 16.5,
-   "min": 10.5,
-   "yagis": 73
+   "max": 17.2,
+   "min": 10.6,
+   "yagis": 88
   },
   "Gaziantep": {
    "durum": "Kapalı",
-   "max": 10.0,
+   "max": 10.6,
    "min": 0.4,
    "yagis": 0
   },
   "Mersin": {
    "durum": "Kapalı",
    "max": 17.0,
-   "min": 7.0,
+   "min": 6.4,
    "yagis": 3
   },
   "Adana": {
    "durum": "Kapalı",
    "max": 16.6,
-   "min": 3.4,
+   "min": 3.1,
    "yagis": 0
   }
  },
@@ -79,6 +79,6 @@
   ],
   "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222.pdf"
  },
- "guncelleme": "2026-12-22T00:36+03:00",
+ "guncelleme": "2026-12-22T22:51+03:00",
  "hatalar": {}
 }
