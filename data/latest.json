@@ -1,84 +1,124 @@
 {
  "kurlar": {
-  "tarih": "22.12.2026",
-  "bulten": "2026/241",
+  "tarih": "23.12.2026",
+  "bulten": "2026/242",
   "USD": {
-   "efektif_alis": 51.3385,
-   "efektif_satis": 51.5442
+   "efektif_alis": 51.3633,
+   "efektif_satis": 51.5691
   },
   "EUR": {
-   "efektif_alis": 54.9249,
-   "efektif_satis": 55.145
+   "efektif_alis": 54.8722,
+   "efektif_satis": 55.0921
   }
  },
  "hava": {
   "İstanbul": {
-   "durum": "Hafif yağmur",
-   "max": 15.8,
-   "min": 10.5,
-   "yagis": 85
+   "durum": "Kapalı",
+   "max": 15.9,
+   "min": 10.2,
+   "yagis": 23
   },
   "Ankara": {
-   "durum": "Hafif yağmur",
-   "max": 7.0,
-   "min": -1.4,
-   "yagis": 78
+   "durum": "Kapalı",
+   "max": 9.4,
+   "min": -0.6,
+   "yagis": 0
   },
   "İzmir": {
-   "durum": "Hafif yağmur",
-   "max": 17.7,
-   "min": 13.7,
-   "yagis": 88
+   "durum": "Kapalı",
+   "max": 18.9,
+   "min": 10.4,
+   "yagis": 3
   },
   "Bursa": {
-   "durum": "Hafif yağmur",
-   "max": 16.4,
-   "min": 4.8,
-   "yagis": 90
+   "durum": "Kapalı",
+   "max": 15.8,
+   "min": 6.0,
+   "yagis": 0
   },
   "Antalya": {
-   "durum": "Sağanak",
-   "max": 17.2,
-   "min": 10.6,
-   "yagis": 88
+   "durum": "Kapalı",
+   "max": 18.9,
+   "min": 9.6,
+   "yagis": 0
   },
   "Gaziantep": {
-   "durum": "Kapalı",
-   "max": 10.6,
-   "min": 0.4,
+   "durum": "Parçalı bulutlu",
+   "max": 12.6,
+   "min": 2.0,
    "yagis": 0
   },
   "Mersin": {
    "durum": "Kapalı",
-   "max": 17.0,
-   "min": 6.4,
-   "yagis": 3
+   "max": 19.8,
+   "min": 7.5,
+   "yagis": 0
   },
   "Adana": {
    "durum": "Kapalı",
-   "max": 16.6,
-   "min": 3.1,
+   "max": 18.8,
+   "min": 3.4,
    "yagis": 0
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-22",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-23",
   "maddeler": [
    {
-    "baslik": "–– Ulusal Gıda Referans Laboratuvar Müdürlüğünün Görev Yetki ve Sorumlulukları ile Çalışma Usul ve Esaslarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-1.htm"
+    "baslik": "–– Yükseköğretim Kurulu Üyeliklerine, Prof. Dr. Naci GÜNDOĞAN, Prof. Dr. Burhaneddin SANDIKÇI, Prof. Dr. Erol ARCAKLIOĞLU, Prof. Dr. Arif BİLGİN’in Seçilmesine Dair Karar (Karar: 2026/435)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-13.pdf"
    },
    {
-    "baslik": "–– Engelli Bireylere Yönelik Sınav Uygulamalarında ve Engelli Kontenjanında Aranacak Sağlık Şartlarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-2.htm"
+    "baslik": "–– Millî Eğitim Bakanlığı Özel Eğitim Kurumları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-1.htm"
    },
    {
-    "baslik": "–– Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-3.htm"
+    "baslik": "–– 2027 Yılı Tanıklık Ücret Tarifesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-2.htm"
+   },
+   {
+    "baslik": "–– Lisanslı Yediemin Depoları Yönetmeliği Ücret Tarifesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-3.htm"
+   },
+   {
+    "baslik": "–– Satış Giderleri Tarifesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-4.htm"
+   },
+   {
+    "baslik": "–– 2872 Sayılı Çevre Kanunu Uyarınca Verilecek İdari Para Cezalarına İlişkin Tebliğ (2027/1)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-5.htm"
+   },
+   {
+    "baslik": "–– 2027 Yılına Ait Genel Yatırım ve Finansman Programının Uygulanmasına İlişkin Usul ve Esasların Belirlenmesine Dair Tebliğ",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-6.htm"
+   },
+   {
+    "baslik": "–– Tütün Mamulleri ve Alkollü İçkilerin Satışına ve Sunumuna İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 15 inci Maddesinin Uygulanması ile İlgili Tebliğ (No: 2026/33)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-7.htm"
+   },
+   {
+    "baslik": "–– Alkol ve Alkollü İçki Tesislerinin Haiz Olmaları Gereken Teknik Şartlar, Kurulmaları, İşletilmeleri ve Denetlenmelerine İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 21 inci Maddesinin Uygulanmasına Dair Tebliğ (No: 2026/34)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-8.htm"
+   },
+   {
+    "baslik": "–– Alkol ve Alkollü İçkilerin İç ve Dış Ticaretine İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 14 üncü ve Geçici 5 inci Maddelerinin Uygulanmasına Dair Tebliğ (No: 2026/35)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-9.htm"
+   },
+   {
+    "baslik": "–– Etil Alkol ve Metanolün Üretimi ile İç ve Dış Ticaretine İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 25 inci ve 26 ncı Maddelerinin Uygulanmasına Dair Tebliğ (No: 2026/36)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-10.htm"
+   },
+   {
+    "baslik": "–– Enerji Piyasası Düzenleme Kurulunun 17/12/2026 Tarihli ve 15128 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-11.pdf"
+   },
+   {
+    "baslik": "–– Enerji Piyasası Düzenleme Kurulunun 17/12/2026 Tarihli ve 15129 Sayılı Kararı",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-12.pdf"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223.pdf"
  },
- "guncelleme": "2026-12-22T22:51+03:00",
+ "guncelleme": "2026-12-23T22:30+03:00",
  "hatalar": {}
 }
