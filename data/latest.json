@@ -14,143 +14,105 @@
  "hava": {
   "İstanbul": {
    "durum": "Hafif yağmur",
-   "max": 9.8,
-   "min": 8.2,
-   "yagis": 75
+   "max": 8.4,
+   "min": 6.7,
+   "yagis": 55
   },
   "Ankara": {
-   "durum": "Sağanak",
-   "max": 15.7,
-   "min": 3.8,
-   "yagis": 88
+   "durum": "Kapalı",
+   "max": 10.5,
+   "min": 1.9,
+   "yagis": 3
   },
   "İzmir": {
-   "durum": "Sağanak",
-   "max": 15.1,
-   "min": 10.8,
-   "yagis": 93
+   "durum": "Hafif yağmur",
+   "max": 14.9,
+   "min": 8.6,
+   "yagis": 45
   },
   "Bursa": {
-   "durum": "Sağanak",
-   "max": 11.7,
-   "min": 6.4,
-   "yagis": 93
+   "durum": "Hafif yağmur",
+   "max": 8.8,
+   "min": 6.6,
+   "yagis": 90
   },
   "Antalya": {
-   "durum": "Sağanak",
-   "max": 19.1,
-   "min": 13.8,
-   "yagis": 93
+   "durum": "Gök gürültülü",
+   "max": 15.4,
+   "min": 12.8,
+   "yagis": 98
   },
   "Gaziantep": {
-   "durum": "Kapalı",
-   "max": 12.4,
-   "min": 6.8,
-   "yagis": 0
+   "durum": "Yağmurlu",
+   "max": 8.6,
+   "min": 4.5,
+   "yagis": 83
   },
   "Mersin": {
    "durum": "Kapalı",
-   "max": 23.0,
-   "min": 14.4,
-   "yagis": 55
+   "max": 18.3,
+   "min": 11.7,
+   "yagis": 28
   },
   "Adana": {
    "durum": "Hafif yağmur",
-   "max": 22.8,
-   "min": 13.8,
-   "yagis": 60
+   "max": 16.6,
+   "min": 10.1,
+   "yagis": 63
   }
  },
  "resmi_gazete": {
-  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-25",
+  "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-26",
   "maddeler": [
    {
-    "baslik": "–– 4458 Sayılı Gümrük Kanununa Göre Tasfiye Edilecek Bazı Eşyaya Uygulanacak Ek Mali Yükümlülük Esaslarının Düzenlenmesi Hakkında Karar (Karar Sayısı: 12153)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-16.pdf"
+    "baslik": "–– İzmir İlinde Yürütülecek Kentsel Dönüşüm Uygulamaları Kapsamında Yapım İçin Yardım Verilmesine İlişkin Karar (Karar Sayısı: 12170)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-1.pdf"
    },
    {
-    "baslik": "–– Kamulaştırma Bilgileri ve Güzergâhları Gösterilen Enerji Nakil Hatlarının Yapımı Amacıyla Bazı Taşınmazların, Türkiye Elektrik Dağıtım Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12154)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-17.pdf"
+    "baslik": "–– Cumhurbaşkanlığı Tarafından Yapılan Atama Hakkında Karar (Karar: 2026/442)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-2.pdf"
    },
    {
-    "baslik": "–– 154/33 kV Palandöken GİS Transformatör Merkezi Sahası Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12155)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-18.pdf"
+    "baslik": "–– 6831 Sayılı Orman Kanununun Ek 15 inci Maddesinin Uygulanmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-3.htm"
    },
    {
-    "baslik": "–– İzmir İlinde Bulunan Bazı Yerlerde Arazi Toplulaştırması ve Tarla İçi Geliştirme Hizmetleri Yapılması Hakkında Karar (Karar Sayısı: 12156)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-19.pdf"
+    "baslik": "–– Sayıştay Denetçi Yardımcılığı Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-4.htm"
    },
    {
-    "baslik": "–– İstanbul İli, Fatih İlçesi Sınırları İçerisinde Bulunan ve Ekli Kroki ile Listelerde Sınır, Koordinat ile Ada Numaraları Gösterilen Taşınmazların, Bazı Alanların Yenileme Alanı Olarak Belirlenmesi Hakkındaki 3/7/2007 Tarihli ve 2007/12375 Sayılı Bakanlar Kurulu Kararının Kapsamından Çıkarılması Hakkında Karar (Karar Sayısı: 12157)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-20.pdf"
+    "baslik": "–– Sayıştay Meslek Mensuplarının Yabancı Ülkelere Gönderilmesi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-5.htm"
    },
    {
-    "baslik": "–– Cumhurbaşkanlığı Tarafından Yapılan Atamalar Hakkında Kararlar (Karar: 2026/440, 441)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-21.pdf"
+    "baslik": "–– 2027 Yılı Bilirkişilik Asgari Ücret Tarifesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm"
    },
    {
-    "baslik": "–– İşkolları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-1.htm"
+    "baslik": "–– Hukuk Muhakemeleri Kanunu Gider Avansı Tarifesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-7.htm"
    },
    {
-    "baslik": "–– Binalarda Enerji Performansı Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-2.htm"
+    "baslik": "–– Hukuk Muhakemeleri Kanunu Tanık Ücret Tarifesi",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-8.htm"
    },
    {
-    "baslik": "–– Gümrüksüz Satış Mağazaları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-3.htm"
+    "baslik": "–– İçme Suyu Arıtma Tesislerini İşletecek Personelin Eğitimi ve Sertifikalandırılmasına İlişkin Tebliğ",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-9.htm"
    },
    {
-    "baslik": "–– Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-4.htm"
+    "baslik": "–– Malvarlığının Dondurulması Kararı (Karar Sayısı: 2026/5)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-10.pdf"
    },
    {
-    "baslik": "–– Elektrik ve Doğal Gaz İletim Sistemi Yatırımlarına İlişkin İş ve İşlemler ile İlgili 2026/16 Sayılı Cumhurbaşkanlığı Genelgesi",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-5.pdf"
-   },
-   {
-    "baslik": "–– Yurt Dışı Tebligat ve İstinabe Taleplerinde Uyulması Gereken Usul ve Esaslara Dair Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6.htm"
-   },
-   {
-    "baslik": "–– Enerji Kimlik Belgesi Uzmanlarının Eğitim ve Denetimlerine Dair Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-7.htm"
-   },
-   {
-    "baslik": "–– 6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 68 inci ve Tüketici Hakem Heyetleri Yönetmeliğinin 6 ncı Maddelerinde Yer Alan Parasal Sınırların Artırılmasına İlişkin Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-8.htm"
-   },
-   {
-    "baslik": "–– 6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 77 nci Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-9.htm"
-   },
-   {
-    "baslik": "–– İş Yeri Dışında Kurulan Sözleşmeler Yönetmeliğinin 2 nci Maddesinde Yer Alan Parasal Sınırın Artırılmasına İlişkin Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-10.htm"
-   },
-   {
-    "baslik": "–– 4646 Sayılı Doğal Gaz Piyasası Kanununun (Elektrik Piyasası Kanununda Değişiklik Yapılması ve Doğal Gaz Piyasası Hakkında Kanun) 9 uncu Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları Hakkında Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-11.htm"
-   },
-   {
-    "baslik": "–– 5015 Sayılı Petrol Piyasası Kanununun 19 uncu Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları Hakkında Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-12.htm"
-   },
-   {
-    "baslik": "–– 5307 Sayılı Sıvılaştırılmış Petrol Gazları (LPG) Piyasası Kanunu ve Elektrik Piyasası Kanununda Değişiklik Yapılmasına Dair Kanunun 16 ncı Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları Hakkında Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-13.htm"
-   },
-   {
-    "baslik": "–– 6446 Sayılı Elektrik Piyasası Kanununun 16 ncı Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları Hakkında Tebliğ",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-14.htm"
-   },
-   {
-    "baslik": "–– Tehlikeli Maddeler İçin Yaptırılacak Zorunlu Sorumluluk Sigortalarına İlişkin Tarife ve Talimatta Değişiklik Yapılmasına Dair Tarife ve Talimat",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-15.htm"
+    "baslik": "–– Malvarlığının Dondurulması Kararının Kaldırılması Kararı (Karar Sayısı: 2026/7)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-11.pdf"
    }
   ],
-  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225.pdf"
+  "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226.pdf"
  },
- "guncelleme": "2026-12-25T22:14+03:00",
- "hatalar": {}
+ "guncelleme": "2026-12-26T20:58+03:00",
+ "hatalar": {
+  "kurlar": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+ }
 }
